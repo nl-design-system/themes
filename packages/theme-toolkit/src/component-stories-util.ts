@@ -37,6 +37,7 @@ export const STORY_GROUPS: { [index: string]: string } = {
   HEADINGS: 'Headings',
   ICON: 'Icons',
   IMAGE: 'Image',
+  LANGUAGE_NAVIGATION: 'Language Navigation',
   LINK_BUTTON_DEFAULT: 'Button that looks like a link',
   LINK_LIST: 'Link List',
   LINK: 'Link',
