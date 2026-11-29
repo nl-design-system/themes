@@ -1,6 +1,26 @@
+import { convertTokenData, stripMeta, usesReferences } from 'style-dictionary/utils';
+import StyleDictionary from 'style-dictionary';
+
 const stringSort = (a, b) => (a === b ? 0 : a > b ? 1 : -1);
 
 const sortByName = (a, b) => stringSort(a.name, b.name);
+
+// The built-in `json` format ignores `outputReferences`, so this variant restores the original
+// reference (e.g. `{basis.color.default.color-default}`) for every token that used one.
+StyleDictionary.registerFormat({
+  name: 'json/dtcg',
+  format: function ({ dictionary, options }) {
+    const { outputReferences, usesDtcg } = options;
+    const tokens = dictionary.allTokens.map((token) => {
+      const originalValue = token.original['$value'];
+      const keepReference =
+        typeof outputReferences === 'function' ? outputReferences(token, { dictionary, usesDtcg }) : outputReferences;
+      return keepReference && usesReferences(originalValue) ? { ...token, $value: originalValue } : token;
+    });
+    const nestedTokens = convertTokenData(tokens, { output: 'object', usesDtcg });
+    return `${JSON.stringify(stripMeta(nestedTokens, options['stripMeta']), null, 2)}\n`;
+  },
+});
 
 const createConfig = ({
   backwardsCompatible = false,
@@ -131,8 +151,16 @@ const createConfig = ({
         buildPath,
         files: [
           {
-            destination: 'tokens.json',
+            destination: 'resolved.tokens.json',
             format: 'json',
+          },
+          {
+            destination: 'tokens.json',
+            format: 'json/dtcg',
+            options: {
+              outputReferences: true,
+              stripMeta: { keep: ['$value', '$type', '$description', '$deprecated', '$extensions'], usesDtcg: true },
+            },
           },
           {
             destination: 'list.json',
