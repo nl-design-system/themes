@@ -63,6 +63,7 @@
   },
   "scripts": {
     "build": "pnpm run clean && pnpm run --recursive build",
+    "changeset": "changeset add",
     "clean": "rimraf dist/ documentation/build/ packages/storybook/dist && pnpm run --recursive clean",
     "deploy": "npm-run-all deploy:**",
     "lint": "npm-run-all --continue-on-error lint:** && prettier --check .",
