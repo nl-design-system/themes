@@ -192,7 +192,7 @@ const testDirectory = (distPath: string) => {
           });
 
           it('contains a variable declaration', () => {
-            expect(content).toContain('"utrechtButtonColor": "');
+            expect(content).toContain('utrechtButtonColor: "');
           });
         });
       });
@@ -212,7 +212,7 @@ const testDirectory = (distPath: string) => {
             content = await readFile(path, 'utf-8');
           });
           it('contains a variable assignment', () => {
-            expect(content).toContain('export const utrechtButtonColor : string;');
+            expect(content).toContain('export const utrechtButtonColor: string;');
           });
         });
       });
