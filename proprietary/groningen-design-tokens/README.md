@@ -9,7 +9,7 @@ This groningen-thema complies with the municipalities' branding.
 ## Custom Files
 
 **openforms.scss**
-Additional styling for Open Formulieren 4.0 voor de nieuwe renderer.
+Separate file with just the extension styling for Open Formulieren 4.0 for the new renderer.
 
 **gpp-woo.scss**
 Additional styling for GGP Woo Groningen. It extends the openforms styling.
