@@ -15,6 +15,15 @@
           "monospace": {
             "$type": "fontFamilies",
             "$value": "IBM Plex Mono, monospace"
+          },
+          "default": {
+            "$type": "fontFamilies",
+            "$value": "IBM Plex Sans, sans-serif",
+            "$deprecated": {
+              "severity": "warning",
+              "message": "Basis-tokens voor font-family zijn uitgebreid. ",
+              "replacementToken": "{basis.text.font-family.primary}"
+            }
           }
         },
         "font-weight": {
@@ -29,6 +38,15 @@
           "bold": {
             "$type": "fontWeights",
             "$value": "Bold"
+          },
+          "default": {
+            "$type": "fontWeights",
+            "$value": "Regular",
+            "$deprecated": {
+              "severity": "warning",
+              "message": "Basis-tokens voor font-weight zijn uitgebreid. ",
+              "replacementToken": "{basis.text.font-weight.normal}"
+            }
           }
         },
         "font-size": {
