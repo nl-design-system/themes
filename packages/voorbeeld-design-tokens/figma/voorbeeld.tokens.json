@@ -251,9 +251,13 @@
     "basis": {
       "text": {
         "font-family": {
-          "default": {
+          "primary": {
             "$type": "fontFamilies",
             "$value": "Noto Sans, sans-serif"
+          },
+          "secondary": {
+            "$type": "fontFamilies",
+            "$value": "Noto Serif, serif"
           },
           "monospace": {
             "$type": "fontFamilies",
@@ -261,9 +265,13 @@
           }
         },
         "font-weight": {
-          "default": {
+          "normal": {
             "$type": "fontWeights",
             "$value": "Regular"
+          },
+          "semi-bold": {
+            "$type": "fontWeights",
+            "$value": "SemiBold"
           },
           "bold": {
             "$type": "fontWeights",
@@ -2711,7 +2719,7 @@
         },
         "font-family": {
           "$type": "fontFamilies",
-          "$value": "{basis.text.font-family.default}"
+          "$value": "{basis.text.font-family.primary}"
         },
         "font-size": {
           "$type": "fontSizes",
@@ -2719,7 +2727,7 @@
         },
         "font-weight": {
           "$type": "fontWeights",
-          "$value": "{basis.text.font-weight.default}"
+          "$value": "{basis.text.font-weight.normal}"
         },
         "line-height": {
           "$type": "lineHeights",
@@ -2877,7 +2885,7 @@
         },
         "font-family": {
           "$type": "fontFamilies",
-          "$value": "Noto Serif, serif"
+          "$value": "{basis.text.font-family.secondary}"
         },
         "font-weight": {
           "$type": "fontWeights",
@@ -2942,7 +2950,7 @@
           },
           "font-family": {
             "$type": "fontFamilies",
-            "$value": "{basis.text.font-family.default}"
+            "$value": "{basis.text.font-family.primary}"
           },
           "font-size": {
             "$type": "fontSizes",
@@ -3313,7 +3321,7 @@
         },
         "font-family": {
           "$type": "fontFamilies",
-          "$value": "{basis.text.font-family.default}"
+          "$value": "{basis.text.font-family.primary}"
         },
         "font-size": {
           "$type": "fontSizes",
@@ -3410,7 +3418,7 @@
         },
         "font-family": {
           "$type": "fontFamilies",
-          "$value": "{basis.text.font-family.default}"
+          "$value": "{basis.text.font-family.primary}"
         },
         "font-size": {
           "$type": "fontSizes",
@@ -3484,7 +3492,7 @@
       "breadcrumb": {
         "font-family": {
           "$type": "fontFamilies",
-          "$value": "{basis.text.font-family.default}"
+          "$value": "{basis.text.font-family.primary}"
         },
         "font-size": {
           "$type": "fontSizes",
@@ -3492,7 +3500,7 @@
         },
         "font-weight": {
           "$type": "fontWeights",
-          "$value": "{basis.text.font-weight.default}"
+          "$value": "{basis.text.font-weight.normal}"
         },
         "line-height": {
           "$type": "lineHeights",
@@ -3560,7 +3568,7 @@
       "breadcrumb-nav": {
         "font-family": {
           "$type": "fontFamilies",
-          "$value": "{basis.text.font-family.default}"
+          "$value": "{basis.text.font-family.primary}"
         },
         "font-size": {
           "$type": "fontSizes",
@@ -3620,7 +3628,7 @@
           "current": {
             "font-weight": {
               "$type": "fontWeights",
-              "$value": "{basis.text.font-weight.default}"
+              "$value": "{basis.text.font-weight.normal}"
             }
           },
           "disabled": {
@@ -3678,7 +3686,7 @@
         },
         "font-family": {
           "$type": "fontFamilies",
-          "$value": "{basis.text.font-family.default}"
+          "$value": "{basis.text.font-family.primary}"
         },
         "font-size": {
           "$type": "fontSizes",
@@ -3686,7 +3694,7 @@
         },
         "font-weight": {
           "$type": "fontWeights",
-          "$value": "{basis.text.font-weight.default}"
+          "$value": "{basis.text.font-weight.normal}"
         },
         "line-height": {
           "$type": "lineHeights",
@@ -3800,7 +3808,7 @@
         },
         "font-family": {
           "$type": "fontFamilies",
-          "$value": "{basis.text.font-family.default}"
+          "$value": "{basis.text.font-family.primary}"
         },
         "min-block-size": {
           "$type": "dimension",
@@ -4912,7 +4920,7 @@
         },
         "font-family": {
           "$type": "fontFamilies",
-          "$value": "{basis.text.font-family.default}"
+          "$value": "{basis.text.font-family.primary}"
         },
         "font-size": {
           "$type": "fontSizes",
@@ -5530,7 +5538,7 @@
             "disabled": {
               "font-weight": {
                 "$type": "fontWeights",
-                "$value": "{basis.text.font-weight.default}"
+                "$value": "{basis.text.font-weight.normal}"
               }
             }
           }
@@ -5806,7 +5814,7 @@
           },
           "font-family": {
             "$type": "fontFamilies",
-            "$value": "{basis.text.font-family.default}"
+            "$value": "{basis.text.font-family.primary}"
           },
           "font-size": {
             "$type": "fontSizes",
@@ -7053,7 +7061,7 @@
         },
         "font-family": {
           "$type": "fontFamilies",
-          "$value": "{basis.text.font-family.default}"
+          "$value": "{basis.text.font-family.primary}"
         },
         "font-size": {
           "$type": "fontSizes",
@@ -7111,7 +7119,7 @@
         },
         "font-family": {
           "$type": "fontFamilies",
-          "$value": "{basis.text.font-family.default}"
+          "$value": "{basis.text.font-family.primary}"
         },
         "font-size": {
           "$type": "fontSizes",
@@ -7157,7 +7165,7 @@
         },
         "font-family": {
           "$type": "fontFamilies",
-          "$value": "{basis.text.font-family.default}"
+          "$value": "{basis.text.font-family.primary}"
         },
         "font-size": {
           "$type": "fontSizes",
@@ -7165,7 +7173,7 @@
         },
         "font-weight": {
           "$type": "fontWeights",
-          "$value": "{basis.text.font-weight.default}"
+          "$value": "{basis.text.font-weight.normal}"
         },
         "line-height": {
           "$type": "lineHeights",
@@ -7430,7 +7438,7 @@
         },
         "font-family": {
           "$type": "fontFamilies",
-          "$value": "{basis.text.font-family.default}"
+          "$value": "{basis.text.font-family.primary}"
         },
         "font-size": {
           "$type": "fontSizes",
@@ -7452,7 +7460,7 @@
         "description": {
           "font-weight": {
             "$type": "fontWeights",
-            "$value": "{basis.text.font-weight.default}"
+            "$value": "{basis.text.font-weight.normal}"
           },
           "padding-inline-start": {
             "$type": "dimension",
@@ -7632,7 +7640,7 @@
             },
             "font-family": {
               "$type": "fontFamilies",
-              "$value": "{basis.text.font-family.default}"
+              "$value": "{basis.text.font-family.primary}"
             },
             "font-size": {
               "$type": "fontSizes",
@@ -7708,7 +7716,7 @@
         },
         "font-family": {
           "$type": "fontFamilies",
-          "$value": "{basis.text.font-family.default}"
+          "$value": "{basis.text.font-family.primary}"
         },
         "font-size": {
           "$type": "fontSizes",
@@ -7716,7 +7724,7 @@
         },
         "font-weight": {
           "$type": "fontWeights",
-          "$value": "{basis.text.font-weight.default}"
+          "$value": "{basis.text.font-weight.normal}"
         },
         "line-height": {
           "$type": "lineHeights",
@@ -7781,7 +7789,7 @@
           },
           "font-family": {
             "$type": "fontFamilies",
-            "$value": "{basis.text.font-family.default}"
+            "$value": "{basis.text.font-family.primary}"
           },
           "font-size": {
             "$type": "fontSizes",
@@ -7837,7 +7845,7 @@
           },
           "font-family": {
             "$type": "fontFamilies",
-            "$value": "{basis.text.font-family.default}"
+            "$value": "{basis.text.font-family.primary}"
           },
           "font-size": {
             "$type": "fontSizes",
@@ -7845,7 +7853,7 @@
           },
           "font-weight": {
             "$type": "fontWeights",
-            "$value": "{basis.text.font-weight.default}"
+            "$value": "{basis.text.font-weight.normal}"
           },
           "line-height": {
             "$type": "lineHeights",
@@ -8163,7 +8171,7 @@
         },
         "font-family": {
           "$type": "fontFamilies",
-          "$value": "{basis.text.font-family.default}"
+          "$value": "{basis.text.font-family.primary}"
         },
         "font-size": {
           "$type": "fontSizes",
@@ -8171,7 +8179,7 @@
         },
         "font-weight": {
           "$type": "fontWeights",
-          "$value": "{basis.text.font-weight.default}"
+          "$value": "{basis.text.font-weight.normal}"
         },
         "line-height": {
           "$type": "lineHeights",
@@ -8205,7 +8213,7 @@
         },
         "font-family": {
           "$type": "fontFamilies",
-          "$value": "{basis.text.font-family.default}"
+          "$value": "{basis.text.font-family.primary}"
         },
         "font-size": {
           "$type": "fontSizes",
@@ -8239,7 +8247,7 @@
         },
         "font-family": {
           "$type": "fontFamilies",
-          "$value": "{basis.text.font-family.default}"
+          "$value": "{basis.text.font-family.primary}"
         },
         "font-size": {
           "$type": "fontSizes",
@@ -8247,7 +8255,7 @@
         },
         "font-weight": {
           "$type": "fontWeights",
-          "$value": "{basis.text.font-weight.default}"
+          "$value": "{basis.text.font-weight.normal}"
         },
         "line-height": {
           "$type": "lineHeights",
@@ -8289,7 +8297,7 @@
         },
         "font-family": {
           "$type": "fontFamilies",
-          "$value": "{basis.text.font-family.default}"
+          "$value": "{basis.text.font-family.primary}"
         },
         "font-size": {
           "$type": "fontSizes",
@@ -8297,7 +8305,7 @@
         },
         "font-weight": {
           "$type": "fontWeights",
-          "$value": "{basis.text.font-weight.default}"
+          "$value": "{basis.text.font-weight.normal}"
         },
         "line-height": {
           "$type": "lineHeights",
@@ -8366,13 +8374,13 @@
           },
           "font-weight": {
             "$type": "fontWeights",
-            "$value": "{basis.text.font-weight.default}"
+            "$value": "{basis.text.font-weight.normal}"
           }
         },
         "checked": {
           "font-weight": {
             "$type": "fontWeights",
-            "$value": "{basis.text.font-weight.default}"
+            "$value": "{basis.text.font-weight.normal}"
           }
         },
         "disabled": {
@@ -8388,7 +8396,7 @@
           },
           "font-weight": {
             "$type": "fontWeights",
-            "$value": "{basis.text.font-weight.default}"
+            "$value": "{basis.text.font-weight.normal}"
           }
         }
       }
@@ -8403,7 +8411,7 @@
         },
         "font-family": {
           "$type": "fontFamilies",
-          "$value": "{basis.text.font-family.default}"
+          "$value": "{basis.text.font-family.primary}"
         },
         "font-size": {
           "$type": "fontSizes",
@@ -8411,7 +8419,7 @@
         },
         "font-weight": {
           "$type": "fontWeights",
-          "$value": "{basis.text.font-weight.default}"
+          "$value": "{basis.text.font-weight.normal}"
         },
         "line-height": {
           "$type": "lineHeights",
@@ -8429,7 +8437,7 @@
       "form-summary": {
         "font-family": {
           "$type": "fontFamilies",
-          "$value": "{basis.text.font-family.default}"
+          "$value": "{basis.text.font-family.primary}"
         },
         "font-size": {
           "$type": "fontSizes",
@@ -8532,7 +8540,7 @@
         "item-value": {
           "font-weight": {
             "$type": "fontWeights",
-            "$value": "{basis.text.font-weight.default}"
+            "$value": "{basis.text.font-weight.normal}"
           },
           "padding-block-end": {
             "$type": "dimension",
@@ -9516,7 +9524,7 @@
           },
           "font-weight": {
             "$type": "fontWeights",
-            "$value": "{basis.text.font-weight.default}"
+            "$value": "{basis.text.font-weight.normal}"
           },
           "text-decoration": {
             "$type": "textDecoration",
@@ -9567,7 +9575,7 @@
         },
         "font-family": {
           "$type": "fontFamilies",
-          "$value": "{basis.text.font-family.default}"
+          "$value": "{basis.text.font-family.primary}"
         },
         "font-size": {
           "$type": "fontSizes",
@@ -10004,7 +10012,7 @@
             },
             "font-family": {
               "$type": "fontFamilies",
-              "$value": "{basis.text.font-family.default}"
+              "$value": "{basis.text.font-family.primary}"
             },
             "font-size": {
               "$type": "fontSizes",
@@ -10200,7 +10208,7 @@
         },
         "font-family": {
           "$type": "fontFamilies",
-          "$value": "{basis.text.font-family.default}"
+          "$value": "{basis.text.font-family.primary}"
         },
         "font-size": {
           "$type": "fontSizes",
@@ -10254,7 +10262,7 @@
         },
         "font-family": {
           "$type": "fontFamilies",
-          "$value": "{basis.text.font-family.default}"
+          "$value": "{basis.text.font-family.primary}"
         },
         "font-size": {
           "$type": "fontSizes",
@@ -10364,7 +10372,7 @@
       "pagination": {
         "font-family": {
           "$type": "fontFamilies",
-          "$value": "{basis.text.font-family.default}"
+          "$value": "{basis.text.font-family.primary}"
         },
         "font-size": {
           "$type": "fontSizes",
@@ -10403,7 +10411,7 @@
           },
           "font-weight": {
             "$type": "fontWeights",
-            "$value": "{basis.text.font-weight.default}"
+            "$value": "{basis.text.font-weight.normal}"
           },
           "padding-block-end": {
             "$type": "dimension",
@@ -10477,7 +10485,7 @@
           },
           "font-weight": {
             "$type": "fontWeights",
-            "$value": "{basis.text.font-weight.default}"
+            "$value": "{basis.text.font-weight.normal}"
           },
           "padding-block-end": {
             "$type": "dimension",
@@ -10536,7 +10544,7 @@
       "pagination": {
         "font-family": {
           "$type": "fontFamilies",
-          "$value": "{basis.text.font-family.default}"
+          "$value": "{basis.text.font-family.primary}"
         },
         "font-size": {
           "$type": "fontSizes",
@@ -10553,7 +10561,7 @@
           },
           "font-weight": {
             "$type": "fontWeights",
-            "$value": "{basis.text.font-weight.default}"
+            "$value": "{basis.text.font-weight.normal}"
           },
           "padding-block-end": {
             "$type": "dimension",
@@ -10579,7 +10587,7 @@
           },
           "font-weight": {
             "$type": "fontWeights",
-            "$value": "{basis.text.font-weight.default}"
+            "$value": "{basis.text.font-weight.normal}"
           }
         },
         "relative-link": {
@@ -10605,7 +10613,7 @@
           },
           "font-weight": {
             "$type": "fontWeights",
-            "$value": "{basis.text.font-weight.default}"
+            "$value": "{basis.text.font-weight.normal}"
           },
           "column-gap": {
             "$type": "dimension",
@@ -10737,7 +10745,7 @@
           },
           "font-weight": {
             "$type": "fontWeights",
-            "$value": "{basis.text.font-weight.default}"
+            "$value": "{basis.text.font-weight.normal}"
           },
           "padding-block-end": {
             "$type": "dimension",
@@ -10852,7 +10860,7 @@
         },
         "font-family": {
           "$type": "fontFamilies",
-          "$value": "{basis.text.font-family.default}"
+          "$value": "{basis.text.font-family.primary}"
         },
         "font-size": {
           "$type": "fontSizes",
@@ -10860,7 +10868,7 @@
         },
         "font-weight": {
           "$type": "fontWeights",
-          "$value": "{basis.text.font-weight.default}"
+          "$value": "{basis.text.font-weight.normal}"
         },
         "line-height": {
           "$type": "lineHeights",
@@ -10883,7 +10891,7 @@
           },
           "font-weight": {
             "$type": "fontWeights",
-            "$value": "{basis.text.font-weight.default}"
+            "$value": "{basis.text.font-weight.normal}"
           },
           "line-height": {
             "$type": "lineHeights",
@@ -10912,7 +10920,7 @@
         },
         "font-family": {
           "$type": "fontFamilies",
-          "$value": "{basis.text.font-family.default}"
+          "$value": "{basis.text.font-family.primary}"
         },
         "font-size": {
           "$type": "fontSizes",
@@ -10920,7 +10928,7 @@
         },
         "font-weight": {
           "$type": "fontWeights",
-          "$value": "{basis.text.font-weight.default}"
+          "$value": "{basis.text.font-weight.normal}"
         },
         "line-height": {
           "$type": "lineHeights",
@@ -10937,7 +10945,7 @@
           },
           "font-weight": {
             "$type": "fontWeights",
-            "$value": "{basis.text.font-weight.default}"
+            "$value": "{basis.text.font-weight.normal}"
           },
           "line-height": {
             "$type": "lineHeights",
@@ -10955,7 +10963,7 @@
           },
           "font-weight": {
             "$type": "fontWeights",
-            "$value": "{basis.text.font-weight.default}"
+            "$value": "{basis.text.font-weight.normal}"
           },
           "line-height": {
             "$type": "lineHeights",
@@ -11083,7 +11091,7 @@
         },
         "font-family": {
           "$type": "fontFamilies",
-          "$value": "{basis.text.font-family.default}"
+          "$value": "{basis.text.font-family.primary}"
         },
         "font-size": {
           "$type": "fontSizes",
@@ -11115,7 +11123,7 @@
       "process-steps": {
         "font-familiy": {
           "$type": "fontFamilies",
-          "$value": "{basis.text.font-family.default}"
+          "$value": "{basis.text.font-family.primary}"
         },
         "font-size": {
           "$type": "fontSizes",
@@ -11148,7 +11156,7 @@
           },
           "font-familiy": {
             "$type": "fontFamilies",
-            "$value": "{basis.text.font-family.default}"
+            "$value": "{basis.text.font-family.primary}"
           },
           "font-size": {
             "$type": "fontSizes",
@@ -11228,7 +11236,7 @@
           },
           "font-family": {
             "$type": "fontFamilies",
-            "$value": "{basis.text.font-family.default}"
+            "$value": "{basis.text.font-family.primary}"
           },
           "font-weight": {
             "$type": "fontWeights",
@@ -11302,7 +11310,7 @@
           },
           "font-familiy": {
             "$type": "fontFamilies",
-            "$value": "{basis.text.font-family.default}"
+            "$value": "{basis.text.font-family.primary}"
           },
           "font-size": {
             "$type": "fontSizes",
@@ -11730,7 +11738,7 @@
         "step-heading": {
           "font-family": {
             "$type": "fontFamilies",
-            "$value": "{basis.text.font-family.default}"
+            "$value": "{basis.text.font-family.primary}"
           },
           "font-size": {
             "$type": "fontSizes",
@@ -11794,7 +11802,7 @@
           },
           "font-family": {
             "$type": "fontFamilies",
-            "$value": "{basis.text.font-family.default}"
+            "$value": "{basis.text.font-family.primary}"
           },
           "font-size": {
             "$type": "fontSizes",
@@ -12160,7 +12168,7 @@
         },
         "font-family": {
           "$type": "fontFamilies",
-          "$value": "{basis.text.font-family.default}"
+          "$value": "{basis.text.font-family.primary}"
         },
         "font-size": {
           "$type": "fontSizes",
@@ -12410,7 +12418,7 @@
         "item": {
           "font-family": {
             "$type": "fontFamilies",
-            "$value": "{basis.text.font-family.default}"
+            "$value": "{basis.text.font-family.primary}"
           },
           "font-size": {
             "$type": "fontSizes",
@@ -12418,7 +12426,7 @@
           },
           "font-weight": {
             "$type": "fontWeights",
-            "$value": "{basis.text.font-weight.default}"
+            "$value": "{basis.text.font-weight.normal}"
           },
           "line-height": {
             "$type": "lineHeights",
@@ -12629,7 +12637,7 @@
         },
         "font-family": {
           "$type": "fontFamilies",
-          "$value": "{basis.text.font-family.default}"
+          "$value": "{basis.text.font-family.primary}"
         },
         "font-size": {
           "$type": "fontSizes",
@@ -12835,7 +12843,7 @@
         },
         "font-family": {
           "$type": "fontFamilies",
-          "$value": "{basis.text.font-family.default}"
+          "$value": "{basis.text.font-family.primary}"
         },
         "font-size": {
           "$type": "fontSizes",
@@ -12925,7 +12933,7 @@
         },
         "font-family": {
           "$type": "fontFamilies",
-          "$value": "{basis.text.font-family.default}"
+          "$value": "{basis.text.font-family.primary}"
         },
         "font-size": {
           "$type": "fontSizes",
@@ -13290,7 +13298,7 @@
       "table": {
         "font-family": {
           "$type": "fontFamilies",
-          "$value": "{basis.text.font-family.default}"
+          "$value": "{basis.text.font-family.primary}"
         },
         "font-size": {
           "$type": "fontSizes",
@@ -13448,7 +13456,7 @@
           },
           "font-family": {
             "$type": "fontFamilies",
-            "$value": "{basis.text.font-family.default}"
+            "$value": "{basis.text.font-family.primary}"
           },
           "font-size": {
             "$type": "fontSizes",
@@ -13456,7 +13464,7 @@
           },
           "font-weight": {
             "$type": "fontWeights",
-            "$value": "{basis.text.font-weight.default}"
+            "$value": "{basis.text.font-weight.normal}"
           },
           "line-height": {
             "$type": "lineHeights",
@@ -13574,7 +13582,7 @@
           },
           "font-family": {
             "$type": "fontFamilies",
-            "$value": "{basis.text.font-family.default}"
+            "$value": "{basis.text.font-family.primary}"
           },
           "font-size": {
             "$type": "fontSizes",
@@ -13582,7 +13590,7 @@
           },
           "font-weight": {
             "$type": "fontWeights",
-            "$value": "{basis.text.font-weight.default}"
+            "$value": "{basis.text.font-weight.normal}"
           },
           "line-height": {
             "$type": "lineHeights",
@@ -13703,7 +13711,7 @@
         },
         "font-family": {
           "$type": "fontFamilies",
-          "$value": "{basis.text.font-family.default}"
+          "$value": "{basis.text.font-family.primary}"
         },
         "gap": {
           "$type": "dimension",
@@ -13772,7 +13780,7 @@
           },
           "font-weight": {
             "$type": "fontWeights",
-            "$value": "{basis.text.font-weight.default}"
+            "$value": "{basis.text.font-weight.normal}"
           },
           "gap": {
             "$type": "dimension",
@@ -13837,7 +13845,7 @@
         },
         "font-family": {
           "$type": "fontFamilies",
-          "$value": "{basis.text.font-family.default}"
+          "$value": "{basis.text.font-family.primary}"
         },
         "font-size": {
           "$type": "fontSizes",
@@ -13845,7 +13853,7 @@
         },
         "font-weight": {
           "$type": "fontWeights",
-          "$value": "{basis.text.font-weight.default}"
+          "$value": "{basis.text.font-weight.normal}"
         },
         "line-height": {
           "$type": "lineHeights",
@@ -14319,7 +14327,7 @@
         },
         "font-weight": {
           "$type": "fontWeights",
-          "$value": "{basis.text.font-weight.default}"
+          "$value": "{basis.text.font-weight.normal}"
         },
         "line-height": {
           "$type": "lineHeights",
@@ -14333,7 +14341,7 @@
       "page-header": {
         "font-family": {
           "$type": "fontFamilies",
-          "$value": "{basis.text.font-family.default}"
+          "$value": "{basis.text.font-family.primary}"
         },
         "padding-block": {
           "$type": "dimension",
@@ -14425,7 +14433,7 @@
           },
           "font-weight": {
             "$type": "fontWeights",
-            "$value": "{basis.text.font-weight.default}"
+            "$value": "{basis.text.font-weight.normal}"
           },
           "line-height": {
             "$type": "lineHeights",
@@ -14558,7 +14566,7 @@
           },
           "font-family": {
             "$type": "fontFamilies",
-            "$value": "{basis.text.font-family.default}"
+            "$value": "{basis.text.font-family.primary}"
           },
           "font-size": {
             "$type": "fontSizes",
@@ -14566,7 +14574,7 @@
           },
           "font-weight": {
             "$type": "fontWeights",
-            "$value": "{basis.text.font-weight.default}"
+            "$value": "{basis.text.font-weight.normal}"
           },
           "line-height": {
             "$type": "lineHeights",
