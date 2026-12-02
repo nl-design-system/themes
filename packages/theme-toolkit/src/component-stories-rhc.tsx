@@ -94,29 +94,5 @@ export const RHC_COMPONENT_STORIES = [
         </LanguageNavigationContent>
       </LanguageNavigationRoot>
     ),
-    detectTokens: {
-      anyOf: [
-        'utrecht.listbox.background-color',
-        'utrecht.listbox.border-color',
-        'utrecht.listbox.border-radius',
-        'utrecht.listbox.border-width',
-        'utrecht.listbox.color',
-        'utrecht.listbox.font-weight',
-        'utrecht.listbox.inline-size',
-        'utrecht.listbox.option.background-color',
-        'utrecht.listbox.option.color',
-        'utrecht.listbox.option.min-block-size',
-        'utrecht.listbox.option.padding-block-end',
-        'utrecht.listbox.option.padding-block-start',
-        'utrecht.listbox.option.padding-inline-end',
-        'utrecht.listbox.option.padding-inline-start',
-        'utrecht.listbox.option.selected.background-color',
-        'utrecht.listbox.option.selected.color',
-        'utrecht.listbox.padding-block-end',
-        'utrecht.listbox.padding-block-start',
-        'utrecht.listbox.padding-inline-end',
-        'utrecht.listbox.padding-inline-start',
-      ],
-    },
   },
 ];
