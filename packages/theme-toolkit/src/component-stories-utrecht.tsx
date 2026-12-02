@@ -3701,11 +3701,13 @@ export const UTRECHT_COMPONENT_STORIES: ComponentStory[] = [
     group: STORY_GROUPS['ALERT_DIALOG'],
     name: 'Utrecht Alert Dialog',
     render: () => (
-      <AlertDialog open>
-        <Heading2>Uw sessie verloopt bijna</Heading2>
-        <Paragraph>U bent 15 minuten niet actief geweest. Over 2 minuten wordt u automatisch uitgelogd.</Paragraph>
-        <Button appearance="primary-action-button">Ingelogd blijven</Button>
-      </AlertDialog>
+      <div style={{ minBlockSize: '16rem', position: 'relative' }}>
+        <AlertDialog open>
+          <Heading2>Uw sessie verloopt bijna</Heading2>
+          <Paragraph>U bent 15 minuten niet actief geweest. Over 2 minuten wordt u automatisch uitgelogd.</Paragraph>
+          <Button appearance="primary-action-button">Ingelogd blijven</Button>
+        </AlertDialog>
+      </div>
     ),
     detectTokens: {
       anyOf: [
