@@ -7,12 +7,14 @@ import { CaseCard } from '@gemeente-denhaag/card';
 import { ActionSingle } from '@gemeente-denhaag/action';
 import { File } from '@gemeente-denhaag/file';
 import { DescriptionList } from '@gemeente-denhaag/descriptionlist';
+import { LanguageSwitcherLogic } from '@gemeente-denhaag/language-switcher';
+import '@gemeente-denhaag/language-switcher/index.css';
+import '@gemeente-denhaag/link/index.css';
 import { Pagination } from '@gemeente-denhaag/pagination';
 import '@gemeente-denhaag/pagination/index.css';
 import { Status } from '@gemeente-denhaag/process-steps';
 import type { StatusProps } from '@gemeente-denhaag/process-steps';
 import { StatusBadge } from '@utrecht/component-library-react/dist/css-module';
-// eslint-disable-next-line no-unused-vars
 
 export const DENHAAG_PROGRESS_LIST_STEPS: StatusProps['steps'] = [
   {
@@ -208,6 +210,53 @@ export const DENHAAG_COMPONENT_STORIES: ComponentStory[] = [
         'denhaag.pagination.font.weight',
         'denhaag.pagination.margin-inline',
         'denhaag.pagination.size',
+      ],
+    },
+  },
+  {
+    storyId: 'react-denhaag-language-navigation--default',
+    component: 'denhaag-language-switcher',
+    group: STORY_GROUPS['LANGUAGE_NAVIGATION'],
+    name: 'Den Haag Language Navigation',
+    render: () => (
+      <LanguageSwitcherLogic
+        label="Kies een taal"
+        languages={[
+          { id: 'nl', label: 'Nederlands', active: true, linkProps: { href: '#nl', hrefLang: 'nl', lang: 'nl' } },
+          { id: 'en', label: 'English', linkProps: { href: '#en', hrefLang: 'en', lang: 'en' } },
+          { id: 'de', label: 'Deutsch', linkProps: { href: '#de', hrefLang: 'de', lang: 'de' } },
+          { id: 'fr', label: 'Français', linkProps: { href: '#fr', hrefLang: 'fr', lang: 'fr' } },
+        ]}
+      />
+    ),
+    detectTokens: {
+      anyOf: [
+        'denhaag.language-switcher.list.item.button.hover-text-decoration',
+        'denhaag.language-switcher.list.item.button.icon.gap',
+        'denhaag.language-switcher.list.item.button.icon.inset-block-start',
+        'denhaag.language-switcher.list.item.button.icon.size',
+        'denhaag.language-switcher.list.item.button.text-decoration',
+        'denhaag.language-switcher.list.item.button.text-underline-offset',
+        'denhaag.language-switcher.list.item.link.active.color',
+        'denhaag.language-switcher.list.item.link.active.font-weight',
+        'denhaag.language-switcher.list.item.link.active.icon.margin-block-end',
+        'denhaag.language-switcher.list.item.link.active.icon.margin-block-start',
+        'denhaag.language-switcher.list.item.link.active.icon.margin-inline-end',
+        'denhaag.language-switcher.list.item.link.active.icon.margin-inline-start',
+        'denhaag.language-switcher.list.item.link.active.icon.padding-block-start',
+        'denhaag.language-switcher.list.item.link.active.icon.padding-inline-start',
+        'denhaag.language-switcher.list.item.list-style',
+        'denhaag.language-switcher.list.item.mobile.padding-block-end',
+        'denhaag.language-switcher.list.item.mobile.padding-block-start',
+        'denhaag.language-switcher.list.item.padding-block-end',
+        'denhaag.language-switcher.list.item.padding-block-start',
+        'denhaag.language-switcher.list.item.tablet.padding-block-end',
+        'denhaag.language-switcher.list.item.tablet.padding-block-start',
+        'denhaag.language-switcher.list.margin-block-end',
+        'denhaag.language-switcher.list.margin-inline-start',
+        'denhaag.language-switcher.list.padding-block-start',
+        'denhaag.language-switcher.list.padding-inline-start',
+        'denhaag.language-switcher.mobile-title.display',
       ],
     },
   },
