@@ -1,5 +1,11 @@
 # @nl-design-system-unstable/groningen-design-tokens
 
+## 8.1.0
+
+### Minor Changes
+
+- 117fb92: Twee custom styling bestanden toegevoegd met aanvullende styling voor OpenFormulieren en voor GPP-Woo.
+
 ## 8.0.0
 
 ### Major Changes
