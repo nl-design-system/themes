@@ -73,6 +73,7 @@ import {
   Icon,
   Image,
   ButtonGroup as ActionGroup,
+  RichText,
 } from '@utrecht/component-library-react/dist/css-module';
 import { Root } from '@utrecht/root-react/css';
 import { PageBody } from '@utrecht/page-body-react/css';
@@ -3717,6 +3718,36 @@ export const UTRECHT_COMPONENT_STORIES: ComponentStory[] = [
         'utrecht.alert-dialog.max-inline-size',
         'utrecht.alert-dialog.min-block-size',
         'utrecht.alert-dialog.min-inline-size',
+      ],
+    },
+  },
+  {
+    storyId: 'react-utrecht-rich-text-content--default',
+    component: 'utrecht-rich-text',
+    group: STORY_GROUPS['RICH_TEXT_CONTENT'],
+    name: 'Utrecht Rich Text Content',
+    render: () => (
+      <RichText>
+        <Heading1>Parkeervergunning aanvragen</Heading1>
+        <Paragraph>
+          Woont u in een gebied waar u betaalt voor parkeren? Dan kunt u een parkeervergunning aanvragen.
+        </Paragraph>
+        <Heading2>Wat heeft u nodig?</Heading2>
+        <UnorderedList>
+          <UnorderedListItem>Uw DigiD</UnorderedListItem>
+          <UnorderedListItem>Het kenteken van uw auto</UnorderedListItem>
+          <UnorderedListItem>Uw rekeningnummer</UnorderedListItem>
+        </UnorderedList>
+        <Paragraph>U krijgt binnen 2 weken bericht van ons.</Paragraph>
+      </RichText>
+    ),
+    detectTokens: {
+      anyOf: [
+        'utrecht.rich-text.acquaintance.margin-block-end',
+        'utrecht.rich-text.best-friend.margin-block-end',
+        'utrecht.rich-text.confidant.margin-block-end',
+        'utrecht.rich-text.friend.margin-block-end',
+        'utrecht.rich-text.stranger.margin-block-end',
       ],
     },
   },
