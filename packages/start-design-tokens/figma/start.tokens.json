@@ -2345,43 +2345,137 @@
       "size": {
         "5xs": {
           "$type": "dimension",
-          "$value": "2px"
+          "$value": "{basis.size.min.5xs}"
         },
         "4xs": {
           "$type": "dimension",
-          "$value": "4px"
+          "$value": "{basis.size.min.4xs}"
         },
         "3xs": {
           "$type": "dimension",
-          "$value": "8px"
+          "$value": "{basis.size.min.3xs}"
         },
         "2xs": {
           "$type": "dimension",
-          "$value": "16px"
+          "$value": "{basis.size.min.2xs}"
         },
         "xs": {
           "$type": "dimension",
-          "$value": "24px"
+          "$value": "{basis.size.min.xs}"
         },
         "sm": {
           "$type": "dimension",
-          "$value": "32px"
+          "$value": "{basis.size.min.sm}"
         },
         "md": {
           "$type": "dimension",
-          "$value": "48px"
+          "$value": "{basis.size.min.md}"
         },
         "lg": {
           "$type": "dimension",
-          "$value": "64px"
+          "$value": "{basis.size.min.lg}"
         },
         "xl": {
           "$type": "dimension",
-          "$value": "96px"
+          "$value": "{basis.size.min.xl}"
         },
         "2xl": {
           "$type": "dimension",
-          "$value": "160px"
+          "$value": "{basis.size.min.2xl}"
+        },
+        "min": {
+          "5xs": {
+            "$type": "dimension",
+            "$value": "2px"
+          },
+          "4xs": {
+            "$type": "dimension",
+            "$value": "4px"
+          },
+          "3xs": {
+            "$type": "dimension",
+            "$value": "8px"
+          },
+          "2xs": {
+            "$type": "dimension",
+            "$value": "16px"
+          },
+          "xs": {
+            "$type": "dimension",
+            "$value": "24px"
+          },
+          "sm": {
+            "$type": "dimension",
+            "$value": "32px"
+          },
+          "md": {
+            "$type": "dimension",
+            "$value": "48px"
+          },
+          "lg": {
+            "$type": "dimension",
+            "$value": "64px"
+          },
+          "xl": {
+            "$type": "dimension",
+            "$value": "96px"
+          },
+          "2xl": {
+            "$type": "dimension",
+            "$value": "160px"
+          }
+        },
+        "max": {
+          "5xs": {
+            "$type": "dimension",
+            "$value": "2px",
+            "$description": "{basis.size.min.5xs}"
+          },
+          "4xs": {
+            "$type": "dimension",
+            "$value": "5px",
+            "$description": "{basis.size.min.4xs} * 1.25"
+          },
+          "3xs": {
+            "$type": "dimension",
+            "$value": "10px",
+            "$description": "{basis.size.min.3xs} * 1.25"
+          },
+          "2xs": {
+            "$type": "dimension",
+            "$value": "20px",
+            "$description": "{basis.size.min.2xs} * 1.25"
+          },
+          "xs": {
+            "$type": "dimension",
+            "$value": "30px",
+            "$description": "{basis.size.min.xs} * 1.25"
+          },
+          "sm": {
+            "$type": "dimension",
+            "$value": "40px",
+            "$description": "{basis.size.min.sm} * 1.25"
+          },
+          "md": {
+            "$type": "dimension",
+            "$value": "60px",
+            "$description": "{basis.size.min.md} * 1.25"
+          },
+          "lg": {
+            "$type": "dimension",
+            "$value": "80px",
+            "$description": "{basis.size.min.lg} * 1.25"
+          },
+          "xl": {
+            "$type": "dimension",
+            "$value": "120px",
+            "$description": "{basis.size.min.xl} * 1.25"
+          },
+          "2xl": {
+            "$type": "dimension",
+            "$value": "200px",
+            "$description": "{basis.size.min.2xl} * 1.25"
+          }
         },
         "icon": {
           "sm": {
@@ -14972,6 +15066,78 @@
             "$value": "{basis.space.row.max.6xl}"
           }
         }
+      },
+      "size": {
+        "5xs": {
+          "$type": "dimension",
+          "$value": "{basis.size.max.5xs}"
+        },
+        "4xs": {
+          "$type": "dimension",
+          "$value": "{basis.size.max.4xs}"
+        },
+        "3xs": {
+          "$type": "dimension",
+          "$value": "{basis.size.max.3xs}"
+        },
+        "2xs": {
+          "$type": "dimension",
+          "$value": "{basis.size.max.2xs}"
+        },
+        "xs": {
+          "$type": "dimension",
+          "$value": "{basis.size.max.xs}"
+        },
+        "sm": {
+          "$type": "dimension",
+          "$value": "{basis.size.max.sm}"
+        },
+        "md": {
+          "$type": "dimension",
+          "$value": "{basis.size.max.md}"
+        },
+        "lg": {
+          "$type": "dimension",
+          "$value": "{basis.size.max.lg}"
+        },
+        "xl": {
+          "$type": "dimension",
+          "$value": "{basis.size.max.xl}"
+        },
+        "2xl": {
+          "$type": "dimension",
+          "$value": "{basis.size.max.2xl}"
+        },
+        "icon": {
+          "sm": {
+            "$type": "dimension",
+            "$value": "{basis.size.icon.max.sm}"
+          },
+          "md": {
+            "$type": "dimension",
+            "$value": "{basis.size.icon.max.md}"
+          },
+          "lg": {
+            "$type": "dimension",
+            "$value": "{basis.size.icon.max.lg}"
+          },
+          "xl": {
+            "$type": "dimension",
+            "$value": "{basis.size.icon.max.xl}"
+          },
+          "2xl": {
+            "$type": "dimension",
+            "$value": "{basis.size.icon.max.2xl}"
+          },
+          "3xl": {
+            "$type": "dimension",
+            "$value": "{basis.size.icon.max.3xl}"
+          },
+          "4xl": {
+            "$type": "dimension",
+            "$value": "{basis.size.icon.max.4xl}"
+          }
+        }
       }
     }
   },
@@ -15192,6 +15358,78 @@
           "6xl": {
             "$type": "dimension",
             "$value": "{basis.space.row.min.6xl}"
+          }
+        }
+      },
+      "size": {
+        "5xs": {
+          "$type": "dimension",
+          "$value": "{basis.size.min.5xs}"
+        },
+        "4xs": {
+          "$type": "dimension",
+          "$value": "{basis.size.min.4xs}"
+        },
+        "3xs": {
+          "$type": "dimension",
+          "$value": "{basis.size.min.3xs}"
+        },
+        "2xs": {
+          "$type": "dimension",
+          "$value": "{basis.size.min.2xs}"
+        },
+        "xs": {
+          "$type": "dimension",
+          "$value": "{basis.size.min.xs}"
+        },
+        "sm": {
+          "$type": "dimension",
+          "$value": "{basis.size.min.sm}"
+        },
+        "md": {
+          "$type": "dimension",
+          "$value": "{basis.size.min.md}"
+        },
+        "lg": {
+          "$type": "dimension",
+          "$value": "{basis.size.min.lg}"
+        },
+        "xl": {
+          "$type": "dimension",
+          "$value": "{basis.size.min.xl}"
+        },
+        "2xl": {
+          "$type": "dimension",
+          "$value": "{basis.size.min.2xl}"
+        },
+        "icon": {
+          "sm": {
+            "$type": "dimension",
+            "$value": "{basis.size.icon.min.sm}"
+          },
+          "md": {
+            "$type": "dimension",
+            "$value": "{basis.size.icon.min.md}"
+          },
+          "lg": {
+            "$type": "dimension",
+            "$value": "{basis.size.icon.min.lg}"
+          },
+          "xl": {
+            "$type": "dimension",
+            "$value": "{basis.size.icon.min.xl}"
+          },
+          "2xl": {
+            "$type": "dimension",
+            "$value": "{basis.size.icon.min.2xl}"
+          },
+          "3xl": {
+            "$type": "dimension",
+            "$value": "{basis.size.icon.min.3xl}"
+          },
+          "4xl": {
+            "$type": "dimension",
+            "$value": "{basis.size.icon.min.4xl}"
           }
         }
       }
