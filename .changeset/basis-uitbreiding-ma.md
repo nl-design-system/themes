@@ -62,23 +62,17 @@ De volgende Basis-tokens zijn toegevoegd:
 
 **Icon-size**
 
-- `basis.size.icon.min.5xs`
-- `basis.size.icon.min.4xs`
-- `basis.size.icon.min.3xs`
-- `basis.size.icon.min.2xs`
-- `basis.size.icon.min.xs`
 - `basis.size.icon.min.sm`
 - `basis.size.icon.min.md`
 - `basis.size.icon.min.lg`
 - `basis.size.icon.min.xl`
 - `basis.size.icon.min.2xl`
-- `basis.size.icon.max.5xs`
-- `basis.size.icon.max.4xs`
-- `basis.size.icon.max.3xs`
-- `basis.size.icon.max.2xs`
-- `basis.size.icon.max.xs`
+- `basis.size.icon.min.3xl`
+- `basis.size.icon.min.4xl`
 - `basis.size.icon.max.sm`
 - `basis.size.icon.max.md`
 - `basis.size.icon.max.lg`
 - `basis.size.icon.max.xl`
 - `basis.size.icon.max.2xl`
+- `basis.size.icon.max.3xl`
+- `basis.size.icon.max.4xl`
