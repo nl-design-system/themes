@@ -79,6 +79,6 @@ De volgende Basis-tokens zijn toegevoegd:
 - `basis.size.icon.max.xs`
 - `basis.size.icon.max.sm`
 - `basis.size.icon.max.md`
-- `basis.icon-size.max.lg`
-- `basis.icon-size.max.xl`
-- `basis.icon-size.max.2xl`
+- `basis.size.icon.max.lg`
+- `basis.size.icon.max.xl`
+- `basis.size.icon.max.2xl`
