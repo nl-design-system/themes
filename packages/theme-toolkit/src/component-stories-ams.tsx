@@ -748,4 +748,28 @@ export const AMS_COMPONENT_STORIES: ComponentStory[] = [
       ],
     },
   },
+  {
+    storyId: 'react-ams-rich-text-content--default',
+    component: 'ams-prose',
+    group: STORY_GROUPS['RICH_TEXT_CONTENT'],
+    name: 'Amsterdam Rich Text Content',
+    render: () => (
+      <div className="ams-prose">
+        <Heading level={1}>Parkeervergunning aanvragen</Heading>
+        <Paragraph>
+          Woont u in een gebied waar u betaalt voor parkeren? Dan kunt u een parkeervergunning aanvragen.
+        </Paragraph>
+        <Heading level={2}>Wat heeft u nodig?</Heading>
+        <UnorderedList>
+          <UnorderedList.Item>Uw DigiD</UnorderedList.Item>
+          <UnorderedList.Item>Het kenteken van uw auto</UnorderedList.Item>
+          <UnorderedList.Item>Uw rekeningnummer</UnorderedList.Item>
+        </UnorderedList>
+        <Paragraph>U krijgt binnen 2 weken bericht van ons.</Paragraph>
+      </div>
+    ),
+    detectTokens: {
+      anyOf: ['ams.space.l', 'ams.space.m', 'ams.space.s', 'ams.space.xl', 'ams.space.xs'],
+    },
+  },
 ];
