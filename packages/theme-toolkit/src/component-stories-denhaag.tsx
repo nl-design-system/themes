@@ -14,11 +14,9 @@ import { Pagination } from '@gemeente-denhaag/pagination';
 import '@gemeente-denhaag/pagination/index.css';
 import { Status } from '@gemeente-denhaag/process-steps';
 import type { StatusProps } from '@gemeente-denhaag/process-steps';
-import { StatusBadge } from '@utrecht/component-library-react/dist/css-module';
+import { StatusBadge, UnorderedList, UnorderedListItem } from '@utrecht/component-library-react/dist/css-module';
 import { RichText } from '@gemeente-denhaag/rich-text';
 import '@gemeente-denhaag/rich-text/index.css';
-import { UnorderedList, UnorderedListItem } from '@gemeente-denhaag/unorderedlist';
-import '@gemeente-denhaag/unorderedlist/index.css';
 import { Heading } from '@nl-design-system-candidate/heading-react/css';
 import { Paragraph } from '@nl-design-system-candidate/paragraph-react/css';
 
@@ -278,7 +276,7 @@ export const DENHAAG_COMPONENT_STORIES: ComponentStory[] = [
           Woont u in een gebied waar u betaalt voor parkeren? Dan kunt u een parkeervergunning aanvragen.
         </Paragraph>
         <Heading level={2}>Wat heeft u nodig?</Heading>
-        <UnorderedList>
+        <UnorderedList className="denhaag-unordered-list">
           <UnorderedListItem>Uw DigiD</UnorderedListItem>
           <UnorderedListItem>Het kenteken van uw auto</UnorderedListItem>
           <UnorderedListItem>Uw rekeningnummer</UnorderedListItem>

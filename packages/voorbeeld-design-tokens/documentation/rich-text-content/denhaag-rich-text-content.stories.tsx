@@ -2,8 +2,7 @@ import { Heading } from '@nl-design-system-candidate/heading-react/css';
 import { Paragraph } from '@nl-design-system-candidate/paragraph-react/css';
 import { RichText } from '@gemeente-denhaag/rich-text';
 import '@gemeente-denhaag/rich-text/index.css';
-import { UnorderedList, UnorderedListItem } from '@gemeente-denhaag/unorderedlist';
-import '@gemeente-denhaag/unorderedlist/index.css';
+import { UnorderedList, UnorderedListItem } from '@utrecht/component-library-react/dist/css-module';
 import type { Meta, StoryObj } from '@storybook/react-vite';
 
 const meta = {
@@ -18,7 +17,7 @@ const meta = {
           Woont u in een gebied waar u betaalt voor parkeren? Dan kunt u een parkeervergunning aanvragen.
         </Paragraph>
         <Heading level={2}>Wat heeft u nodig?</Heading>
-        <UnorderedList>
+        <UnorderedList className="denhaag-unordered-list">
           <UnorderedListItem>Uw DigiD</UnorderedListItem>
           <UnorderedListItem>Het kenteken van uw auto</UnorderedListItem>
           <UnorderedListItem>Uw rekeningnummer</UnorderedListItem>
