@@ -15,6 +15,12 @@ import '@gemeente-denhaag/pagination/index.css';
 import { Status } from '@gemeente-denhaag/process-steps';
 import type { StatusProps } from '@gemeente-denhaag/process-steps';
 import { StatusBadge } from '@utrecht/component-library-react/dist/css-module';
+import { RichText } from '@gemeente-denhaag/rich-text';
+import '@gemeente-denhaag/rich-text/index.css';
+import { UnorderedList, UnorderedListItem } from '@gemeente-denhaag/unorderedlist';
+import '@gemeente-denhaag/unorderedlist/index.css';
+import { Heading } from '@nl-design-system-candidate/heading-react/css';
+import { Paragraph } from '@nl-design-system-candidate/paragraph-react/css';
 
 export const DENHAAG_PROGRESS_LIST_STEPS: StatusProps['steps'] = [
   {
@@ -257,6 +263,36 @@ export const DENHAAG_COMPONENT_STORIES: ComponentStory[] = [
         'denhaag.language-switcher.list.padding-block-start',
         'denhaag.language-switcher.list.padding-inline-start',
         'denhaag.language-switcher.mobile-title.display',
+      ],
+    },
+  },
+  {
+    storyId: 'react-denhaag-rich-text-content--default',
+    component: 'denhaag-rich-text',
+    group: STORY_GROUPS['RICH_TEXT_CONTENT'],
+    name: 'Den Haag Rich Text Content',
+    render: () => (
+      <RichText>
+        <Heading level={1}>Parkeervergunning aanvragen</Heading>
+        <Paragraph>
+          Woont u in een gebied waar u betaalt voor parkeren? Dan kunt u een parkeervergunning aanvragen.
+        </Paragraph>
+        <Heading level={2}>Wat heeft u nodig?</Heading>
+        <UnorderedList>
+          <UnorderedListItem>Uw DigiD</UnorderedListItem>
+          <UnorderedListItem>Het kenteken van uw auto</UnorderedListItem>
+          <UnorderedListItem>Uw rekeningnummer</UnorderedListItem>
+        </UnorderedList>
+        <Paragraph>U krijgt binnen 2 weken bericht van ons.</Paragraph>
+      </RichText>
+    ),
+    detectTokens: {
+      anyOf: [
+        'denhaag.rich-text.acquaintance.margin-block-end',
+        'denhaag.rich-text.best-friend.margin-block-end',
+        'denhaag.rich-text.confidant.margin-block-end',
+        'denhaag.rich-text.friend.margin-block-end',
+        'denhaag.rich-text.stranger.margin-block-end',
       ],
     },
   },
