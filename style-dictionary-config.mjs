@@ -259,7 +259,22 @@ const createConfig = ({
 };
 
 /**
- * Style Dictionary preprocessor to remove all tokens that start with "color-scheme-".
+ * Token sets that are optional overrides on top of the default theme, and must not end up in it:
+ * - "color-scheme-*" (e.g. "color-scheme-dark/common")
+ * - "presets/*" (e.g. "presets/color-scheme/dark/common", "presets/viewport/large/common/basis")
+ */
+const isOptionalTokenSet = (key) => key.startsWith('color-scheme-') || key.startsWith('presets/');
+
+/**
+ * Token sets that belong to the dark color scheme:
+ * - "color-scheme-dark/*" (e.g. "color-scheme-dark/common")
+ * - "presets/color-scheme/dark/*" (e.g. "presets/color-scheme/dark/common")
+ */
+const isColorSchemeDarkTokenSet = (key) =>
+  key.startsWith('color-scheme-dark/') || key.startsWith('presets/color-scheme/dark/');
+
+/**
+ * Style Dictionary preprocessor to remove all optional token sets: those that start with "color-scheme-" or "presets/".
  * This is used to create a default color scheme configuration.
  *
  * Register with:
@@ -276,7 +291,7 @@ const colorSchemeDefaultPreprocessor = {
     const clonedDictionary = structuredClone(dictionary);
 
     Object.keys(clonedDictionary).forEach((key) => {
-      if (key.startsWith('color-scheme-')) {
+      if (isOptionalTokenSet(key)) {
         /* eslint-disable-next-line @typescript-eslint/no-dynamic-delete */
         delete clonedDictionary[key];
       }
@@ -287,7 +302,8 @@ const colorSchemeDefaultPreprocessor = {
 };
 
 /**
- * Style Dictionary preprocessor to include only tokens that belong to the "color-scheme-dark" tokenset.
+ * Style Dictionary preprocessor to include only tokens that belong to the dark color scheme token sets:
+ * "color-scheme-dark/*" or "presets/color-scheme/dark/*".
  * This is used to create a dark color scheme configuration.
  *
  * Register with:
@@ -304,7 +320,7 @@ const colorSchemeDarkPreprocessor = {
     const clonedDictionary = structuredClone(dictionary);
 
     Object.keys(clonedDictionary).forEach((key) => {
-      if (!key.startsWith('color-scheme-dark/')) {
+      if (!isColorSchemeDarkTokenSet(key)) {
         /* eslint-disable-next-line @typescript-eslint/no-dynamic-delete */
         delete clonedDictionary[key];
       }
