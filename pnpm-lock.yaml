@@ -676,7 +676,7 @@ importers:
         version: 7.25.0
       '@gemeente-denhaag/language-switcher':
         specifier: 3.2.4
-        version: 3.2.4(@babel/runtime@7.25.0)(react-dom@19.3.0)(react@19.3.0)
+        version: 3.2.4(@babel/runtime@7.25.0)(react-dom@19.3.0)
       '@gemeente-denhaag/link':
         specifier: 4.2.3
         version: 4.2.3(react-dom@19.3.0)(react@19.3.0)
@@ -726,12 +726,15 @@ importers:
       '@gemeente-denhaag/card':
         specifier: 4.1.0
         version: 4.1.0(react-dom@19.3.0)(react@19.3.0)
+      '@gemeente-denhaag/contact-timeline':
+        specifier: 4.1.6
+        version: 4.1.6(@babel/runtime@7.25.0)(react-dom@19.3.0)
       '@gemeente-denhaag/descriptionlist':
         specifier: 4.1.2
         version: 4.1.2(react-dom@19.3.0)(react@19.3.0)
       '@gemeente-denhaag/file':
         specifier: 2.4.0
-        version: 2.4.0(@babel/runtime@7.25.0)(date-fns@2.30.0)(react-dom@19.3.0)(react@19.3.0)
+        version: 2.4.0(@babel/runtime@7.25.0)(date-fns@2.30.0)(react-dom@19.3.0)
       '@gemeente-denhaag/icons':
         specifier: 3.1.0
         version: 3.1.0(react-dom@19.3.0)(react@19.3.0)
@@ -803,7 +806,7 @@ importers:
         version: link:../tokens-lib
       '@rijkshuisstijl-community/components-react':
         specifier: 14.0.0
-        version: 14.0.0(@babel/runtime@7.25.0)(date-fns@2.30.0)(react-dom@19.3.0)(react@19.3.0)(supports-color@9.3.1)(vite@5.3.5(@types/node@24.10.4)(sass@1.77.8))
+        version: 14.0.0(@babel/runtime@7.25.0)(date-fns@2.30.0)(react-dom@19.3.0)(supports-color@9.3.1)(vite@5.3.5(@types/node@24.10.4)(sass@1.77.8))
       '@rollup/plugin-babel':
         specifier: 6.0.4
         version: 6.0.4(@babel/core@7.29.0(supports-color@9.3.1))(@types/babel__core@7.20.5)(rollup@4.19.2)(supports-color@9.3.1)
@@ -1258,6 +1261,9 @@ importers:
       '@gemeente-denhaag/card':
         specifier: 4.1.0
         version: 4.1.0(react-dom@19.3.0)(react@19.3.0)
+      '@gemeente-denhaag/contact-timeline':
+        specifier: 4.1.6
+        version: 4.1.6(@babel/runtime@7.29.10)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
       '@gemeente-denhaag/descriptionlist':
         specifier: 4.1.2
         version: 4.1.2(react-dom@19.3.0)(react@19.3.0)
@@ -1272,7 +1278,7 @@ importers:
         version: 3.2.4(@babel/runtime@7.29.10)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
       '@gemeente-denhaag/link':
         specifier: 4.2.3
-        version: 4.2.3(react-dom@19.3.0)(react@19.3.0)
+        version: 4.2.3(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
       '@gemeente-denhaag/pagination':
         specifier: 3.1.2
         version: 3.1.2(react-dom@19.3.0)(react@19.3.0)
@@ -3736,8 +3742,20 @@ packages:
       react: 18 || 19
       react-dom: 18 || 19
 
+  '@gemeente-denhaag/button@4.0.0':
+    resolution: {integrity: sha512-9tOdzupEPQf86iNNbHQeHTPpt1+D14zNsJsMqazdEtahPhF/h45jLVvwUu3IGFsvWZ7qeLi3h4bwLvkGEpcEoQ==}
+    peerDependencies:
+      react: 18 || 19
+      react-dom: 18 || 19
+
   '@gemeente-denhaag/card@4.1.0':
     resolution: {integrity: sha512-95kPzuca+NMUHO79HIHzuEZvEMvBCoAT9cxbZ8gHEsKEmpEjEX7Z0FtlBFW3D2/FJQCD/FjCvEAkS6h1ohVsOw==}
+    peerDependencies:
+      react: 18 || 19
+      react-dom: 18 || 19
+
+  '@gemeente-denhaag/contact-timeline@4.1.6':
+    resolution: {integrity: sha512-yU5F6V9wcjLi6fsW2tihvV9sz3/loZHi8dkdizT72m51WV7Og30+C8ao7z1e+sNaWeYBYeB7l8A7hotD5sFuAg==}
     peerDependencies:
       react: 18 || 19
       react-dom: 18 || 19
@@ -3753,6 +3771,12 @@ packages:
 
   '@gemeente-denhaag/file@2.4.0':
     resolution: {integrity: sha512-Ov8yl6T8L26AyUnaZoZ4EygVJeW1oRPJU3DCOAK1eAThJzZ5UgcdB/KiUtlTToUOdOVfxb/DccMqOH7s4a5IBg==}
+    peerDependencies:
+      react: 18 || 19
+      react-dom: 18 || 19
+
+  '@gemeente-denhaag/file@2.7.0':
+    resolution: {integrity: sha512-wsxUldSPp2Ui1sNgmrPSc5Y7lpquu/6EZzWOnzZfCQGo4AIXUcnURRnHVIrY/OWMD+6yCaL5QfFNxhZ8CrO7Vw==}
     peerDependencies:
       react: 18 || 19
       react-dom: 18 || 19
@@ -3823,8 +3847,20 @@ packages:
       react: 18 || 19
       react-dom: 18 || 19
 
+  '@gemeente-denhaag/paragraph@2.2.3':
+    resolution: {integrity: sha512-aHN0CbgR3ZEyzB4/lt4tghA2/zve2raFY5MtC9SFfQmqyZXt8Xfnks6VoKcdaikpfTFo3lYWoNnAE2nm46O5Sw==}
+    peerDependencies:
+      react: 18 || 19
+      react-dom: 18 || 19
+
   '@gemeente-denhaag/process-steps@4.2.3':
     resolution: {integrity: sha512-Q/b4nt3gVp36dilRN22kx3KQeBY4lqY9DXlE7Dg0dFZMKM3DecLjv8HZJ4PmwRQc1wzqJsdVGQr05JE4bE7YUg==}
+    peerDependencies:
+      react: 18 || 19
+      react-dom: 18 || 19
+
+  '@gemeente-denhaag/process-steps@4.3.5':
+    resolution: {integrity: sha512-JNQ+gatEUNeqpKllSBVwLzK0ol5YEzqc5Io9bKY8nZlS5Ov2jsY/xo3neDjHmoTyw8GYfcnfuJlabFegR4dRZg==}
     peerDependencies:
       react: 18 || 19
       react-dom: 18 || 19
@@ -3847,6 +3883,12 @@ packages:
       react: 18 || 19
       react-dom: 18 || 19
 
+  '@gemeente-denhaag/step-marker@3.1.3':
+    resolution: {integrity: sha512-TuDf+jih82NWYvhpSmbnx45gok2zmfSEYXrg4L5SfPpPkhqAthSp9nqioVWzuVj42EYyT79tpE3w7Z087zjW3A==}
+    peerDependencies:
+      react: 18 || 19
+      react-dom: 18 || 19
+
   '@gemeente-denhaag/utils@2.1.0':
     resolution: {integrity: sha512-/owf96o2+SA65NnJppjDbJo/O6R4RlMJFXfe+r62I88nswMLhIKwy8Fdx3Ug1Q5YbuhVILiwplaFUAV+Yh9hNg==}
     peerDependencies:
@@ -3855,6 +3897,12 @@ packages:
 
   '@gemeente-denhaag/utils@3.0.1':
     resolution: {integrity: sha512-9chFgxFCZLnQcF8/DGkBQEAxCJ8kFI2ODoH46z4RgQx3q2V5agdZet6Kd7Tme9gBzWLsU8Z6FFYbn+oGMvM33A==}
+    peerDependencies:
+      react: 18 || 19
+      react-dom: 18 || 19
+
+  '@gemeente-denhaag/utils@3.1.2':
+    resolution: {integrity: sha512-XAu1PHqZ6fdnnZ1w6QHbCyJGfXniyJiMCqpZGQEGOzJgekFKMAoVmMGFQgFa6MOKyFpY9l8uwpN+bensCDEkdA==}
     peerDependencies:
       react: 18 || 19
       react-dom: 18 || 19
@@ -7062,6 +7110,9 @@ packages:
 
   date-fns@4.1.0:
     resolution: {integrity: sha512-Ukq0owbQXxa/U3EGtsdVBkR1w7KOQ5gIBqdH2hkvknzZPYvBxb/aa6E8L7tmjFtkwZBu3UXBbjIgPo/Ez4xaNg==}
+
+  date-fns@4.4.0:
+    resolution: {integrity: sha512-+1UMbeh68lH1SegH83CGWwpb6OHHbpSgr3+s5Eww5M4CAgswBpoWS0AjTOfEJ33HiYKz1hdj/KTFprzXHmq/6w==}
 
   debug@3.2.7:
     resolution: {integrity: sha512-CFjzYYAi4ThfiQvizrFQevTTXHtnCqWfe7x1AhgEscTz6ZbLbfoLRLPugTQyBth6f8ZERVUSyWHFD/7Wu4t1XQ==}
@@ -10663,7 +10714,7 @@ snapshots:
       '@amsterdam/design-system-assets': 2.7.0
       '@amsterdam/design-system-tokens': 4.4.0
 
-  '@amsterdam/design-system-react-icons@1.0.0(react-dom@19.3.0)(react@19.3.0)':
+  '@amsterdam/design-system-react-icons@1.0.0(react-dom@19.3.0(react@19.3.0))(react@19.3.0)':
     dependencies:
       react: 19.3.0
       react-dom: 19.3.0(react@19.3.0)
@@ -10678,9 +10729,9 @@ snapshots:
       react: 19.3.0
       react-dom: 19.3.0(react@19.3.0)
 
-  '@amsterdam/design-system-react@1.1.0(react-dom@19.3.0)(react@19.3.0)':
+  '@amsterdam/design-system-react@1.1.0(react-dom@19.3.0(react@19.3.0))(react@19.3.0)':
     dependencies:
-      '@amsterdam/design-system-react-icons': 1.0.0(react-dom@19.3.0)(react@19.3.0)
+      '@amsterdam/design-system-react-icons': 1.0.0(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
       '@babel/runtime': 7.27.4
       clsx: 2.1.1
       react: 19.3.0
@@ -11512,6 +11563,11 @@ snapshots:
       react: 19.3.0
       react-dom: 19.3.0(react@19.3.0)
 
+  '@gemeente-denhaag/button@4.0.0(react-dom@19.3.0(react@19.3.0))(react@19.3.0)':
+    dependencies:
+      react: 19.3.0
+      react-dom: 19.3.0(react@19.3.0)
+
   '@gemeente-denhaag/card@4.1.0(react-dom@19.3.0)(react@19.3.0)':
     dependencies:
       '@gemeente-denhaag/icons': 3.1.0(react-dom@19.3.0)(react@19.3.0)
@@ -11522,6 +11578,33 @@ snapshots:
       react: 19.3.0
       react-dom: 19.3.0(react@19.3.0)
 
+  '@gemeente-denhaag/contact-timeline@4.1.6(@babel/runtime@7.25.0)(react-dom@19.3.0)':
+    dependencies:
+      '@gemeente-denhaag/file': 2.7.0(@babel/runtime@7.25.0)(react-dom@19.3.0)
+      '@gemeente-denhaag/icons': 4.3.0(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      '@gemeente-denhaag/paragraph': 2.2.3(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      '@gemeente-denhaag/process-steps': 4.3.5(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      '@gemeente-denhaag/step-marker': 3.1.3(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      '@gemeente-denhaag/utils': 3.1.2(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      clsx: 2.1.1
+      react-dom: 19.3.0(react@19.3.0)
+    transitivePeerDependencies:
+      - '@babel/runtime'
+
+  '@gemeente-denhaag/contact-timeline@4.1.6(@babel/runtime@7.29.10)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)':
+    dependencies:
+      '@gemeente-denhaag/file': 2.7.0(@babel/runtime@7.29.10)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      '@gemeente-denhaag/icons': 4.3.0(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      '@gemeente-denhaag/paragraph': 2.2.3(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      '@gemeente-denhaag/process-steps': 4.3.5(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      '@gemeente-denhaag/step-marker': 3.1.3(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      '@gemeente-denhaag/utils': 3.1.2(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      clsx: 2.1.1
+      react: 19.3.0
+      react-dom: 19.3.0(react@19.3.0)
+    transitivePeerDependencies:
+      - '@babel/runtime'
+
   '@gemeente-denhaag/descriptionlist@4.1.2(react-dom@19.3.0)(react@19.3.0)':
     dependencies:
       clsx: 2.1.1
@@ -11530,7 +11613,7 @@ snapshots:
 
   '@gemeente-denhaag/design-tokens@1.2.0': {}
 
-  '@gemeente-denhaag/file@2.4.0(@babel/runtime@7.25.0)(date-fns@2.30.0)(react-dom@19.3.0)(react@19.3.0)':
+  '@gemeente-denhaag/file@2.4.0(@babel/runtime@7.25.0)(date-fns@2.30.0)(react-dom@19.3.0)':
     dependencies:
       '@gemeente-denhaag/icons': 4.0.1(react-dom@19.3.0)(react@19.3.0)
       '@utrecht/component-library-react': 10.3.10(@babel/runtime@7.25.0)(date-fns@2.30.0)(react-dom@19.3.0)
@@ -11555,6 +11638,25 @@ snapshots:
       - react-vega
       - vega
 
+  '@gemeente-denhaag/file@2.7.0(@babel/runtime@7.25.0)(react-dom@19.3.0)':
+    dependencies:
+      '@gemeente-denhaag/icons': 4.3.0(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      '@utrecht/component-library-react': 15.0.0(@babel/runtime@7.25.0)(react-dom@19.3.0)
+      clsx: 2.1.1
+      react-dom: 19.3.0(react@19.3.0)
+    transitivePeerDependencies:
+      - '@babel/runtime'
+
+  '@gemeente-denhaag/file@2.7.0(@babel/runtime@7.29.10)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)':
+    dependencies:
+      '@gemeente-denhaag/icons': 4.3.0(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      '@utrecht/component-library-react': 15.0.0(@babel/runtime@7.29.10)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      clsx: 2.1.1
+      react: 19.3.0
+      react-dom: 19.3.0(react@19.3.0)
+    transitivePeerDependencies:
+      - '@babel/runtime'
+
   '@gemeente-denhaag/icons@3.1.0(react-dom@19.3.0)(react@19.3.0)':
     dependencies:
       clsx: 2.1.1
@@ -11573,15 +11675,15 @@ snapshots:
       react: 19.3.0
       react-dom: 19.3.0(react@19.3.0)
 
-  '@gemeente-denhaag/icons@4.3.0(react-dom@19.3.0)(react@19.3.0)':
+  '@gemeente-denhaag/icons@4.3.0(react-dom@19.3.0(react@19.3.0))(react@19.3.0)':
     dependencies:
       clsx: 2.1.1
       react: 19.3.0
       react-dom: 19.3.0(react@19.3.0)
 
-  '@gemeente-denhaag/language-switcher@3.2.4(@babel/runtime@7.25.0)(react-dom@19.3.0)(react@19.3.0)':
+  '@gemeente-denhaag/language-switcher@3.2.4(@babel/runtime@7.25.0)(react-dom@19.3.0)':
     dependencies:
-      '@gemeente-denhaag/icons': 4.3.0(react-dom@19.3.0)(react@19.3.0)
+      '@gemeente-denhaag/icons': 4.3.0(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
       '@gemeente-denhaag/link': 4.2.3(react-dom@19.3.0)(react@19.3.0)
       '@gemeente-denhaag/link-button': 3.2.3(@babel/runtime@7.25.0)(react-dom@19.3.0)
       clsx: 2.1.1
@@ -11591,8 +11693,8 @@ snapshots:
 
   '@gemeente-denhaag/language-switcher@3.2.4(@babel/runtime@7.29.10)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)':
     dependencies:
-      '@gemeente-denhaag/icons': 4.3.0(react-dom@19.3.0)(react@19.3.0)
-      '@gemeente-denhaag/link': 4.2.3(react-dom@19.3.0)(react@19.3.0)
+      '@gemeente-denhaag/icons': 4.3.0(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      '@gemeente-denhaag/link': 4.2.3(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
       '@gemeente-denhaag/link-button': 3.2.3(@babel/runtime@7.29.10)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
       clsx: 2.1.1
       react: 19.3.0
@@ -11627,6 +11729,11 @@ snapshots:
       react: 19.3.0
       react-dom: 19.3.0(react@19.3.0)
 
+  '@gemeente-denhaag/link@4.2.3(react-dom@19.3.0(react@19.3.0))(react@19.3.0)':
+    dependencies:
+      react: 19.3.0
+      react-dom: 19.3.0(react@19.3.0)
+
   '@gemeente-denhaag/link@4.2.3(react-dom@19.3.0)(react@19.3.0)':
     dependencies:
       react: 19.3.0
@@ -11648,12 +11755,26 @@ snapshots:
       react: 19.3.0
       react-dom: 19.3.0(react@19.3.0)
 
+  '@gemeente-denhaag/paragraph@2.2.3(react-dom@19.3.0(react@19.3.0))(react@19.3.0)':
+    dependencies:
+      react: 19.3.0
+      react-dom: 19.3.0(react@19.3.0)
+
   '@gemeente-denhaag/process-steps@4.2.3(react-dom@19.3.0)(react@19.3.0)':
     dependencies:
       '@gemeente-denhaag/button': 3.0.2(react-dom@19.3.0)(react@19.3.0)
       '@gemeente-denhaag/icons': 4.0.1(react-dom@19.3.0)(react@19.3.0)
       '@gemeente-denhaag/step-marker': 3.0.1(react-dom@19.3.0)
       clsx: 2.1.1
+      react-dom: 19.3.0(react@19.3.0)
+
+  '@gemeente-denhaag/process-steps@4.3.5(react-dom@19.3.0(react@19.3.0))(react@19.3.0)':
+    dependencies:
+      '@gemeente-denhaag/button': 4.0.0(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      '@gemeente-denhaag/icons': 4.3.0(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      '@gemeente-denhaag/step-marker': 3.1.3(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      clsx: 2.1.1
+      react: 19.3.0
       react-dom: 19.3.0(react@19.3.0)
 
   '@gemeente-denhaag/rich-text@5.1.3(react-dom@19.3.0)(react@19.3.0)':
@@ -11674,6 +11795,13 @@ snapshots:
       clsx: 2.1.1
       react-dom: 19.3.0(react@19.3.0)
 
+  '@gemeente-denhaag/step-marker@3.1.3(react-dom@19.3.0(react@19.3.0))(react@19.3.0)':
+    dependencies:
+      '@gemeente-denhaag/icons': 4.3.0(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      clsx: 2.1.1
+      react: 19.3.0
+      react-dom: 19.3.0(react@19.3.0)
+
   '@gemeente-denhaag/utils@2.1.0(react-dom@19.3.0)(react@19.3.0)':
     dependencies:
       date-fns: 4.1.0
@@ -11683,6 +11811,12 @@ snapshots:
   '@gemeente-denhaag/utils@3.0.1(react-dom@19.3.0)(react@19.3.0)':
     dependencies:
       date-fns: 4.1.0
+      react: 19.3.0
+      react-dom: 19.3.0(react@19.3.0)
+
+  '@gemeente-denhaag/utils@3.1.2(react-dom@19.3.0(react@19.3.0))(react@19.3.0)':
+    dependencies:
+      date-fns: 4.4.0
       react: 19.3.0
       react-dom: 19.3.0(react@19.3.0)
 
@@ -12540,9 +12674,9 @@ snapshots:
       - vite
       - vitest
 
-  '@rijkshuisstijl-community/components-react@14.0.0(@babel/runtime@7.25.0)(date-fns@2.30.0)(react-dom@19.3.0)(react@19.3.0)(supports-color@9.3.1)(vite@5.3.5(@types/node@24.10.4)(sass@1.77.8))':
+  '@rijkshuisstijl-community/components-react@14.0.0(@babel/runtime@7.25.0)(date-fns@2.30.0)(react-dom@19.3.0)(supports-color@9.3.1)(vite@5.3.5(@types/node@24.10.4)(sass@1.77.8))':
     dependencies:
-      '@amsterdam/design-system-react': 1.1.0(react-dom@19.3.0)(react@19.3.0)
+      '@amsterdam/design-system-react': 1.1.0(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
       '@nl-design-system-candidate/link-react': 1.1.8(@babel/runtime@7.25.0)
       '@nl-design-system-candidate/skip-link-react': 1.1.7(@babel/runtime@7.25.0)
       '@rijkshuisstijl-community/accordion-react': 3.0.1(@babel/runtime@7.25.0)(date-fns@2.30.0)(react-dom@19.3.0)(supports-color@9.3.1)(vite@5.3.5(@types/node@24.10.4)(sass@1.77.8))
@@ -12571,7 +12705,7 @@ snapshots:
 
   '@rijkshuisstijl-community/components-react@14.0.0(@babel/runtime@7.29.10)(date-fns@2.30.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(supports-color@9.3.1)(vite@5.3.5(@types/node@24.10.4)(sass@1.77.8))':
     dependencies:
-      '@amsterdam/design-system-react': 1.1.0(react-dom@19.3.0)(react@19.3.0)
+      '@amsterdam/design-system-react': 1.1.0(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
       '@nl-design-system-candidate/link-react': 1.1.8(@babel/runtime@7.29.10)(react@19.3.0)
       '@nl-design-system-candidate/skip-link-react': 1.1.7(@babel/runtime@7.29.10)(react@19.3.0)
       '@rijkshuisstijl-community/accordion-react': 3.0.1(@babel/runtime@7.29.10)(date-fns@2.30.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(supports-color@9.3.1)(vite@5.3.5(@types/node@24.10.4)(sass@1.77.8))
@@ -16639,6 +16773,8 @@ snapshots:
       '@babel/runtime': 7.25.7
 
   date-fns@4.1.0: {}
+
+  date-fns@4.4.0: {}
 
   debug@3.2.7(supports-color@9.3.1):
     dependencies:

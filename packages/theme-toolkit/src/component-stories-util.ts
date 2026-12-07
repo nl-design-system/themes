@@ -19,6 +19,7 @@ export const STORY_GROUPS: { [index: string]: string } = {
   CODE: 'Code',
   COLOR_SAMPLE: 'Color Sample',
   COMBOBOX: 'Combobox',
+  CONTACT_TIMELINE: 'Contact Timeline',
   CUSTOMIZABLE_TEXT_INPUT: 'Customizable Text Input',
   DATA_SUMMARY: 'Data Summary',
   DATE_INPUT: 'Date Input',
