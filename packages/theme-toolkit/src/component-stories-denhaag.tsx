@@ -12,6 +12,9 @@ import '@gemeente-denhaag/language-switcher/index.css';
 import '@gemeente-denhaag/link/index.css';
 import { Pagination } from '@gemeente-denhaag/pagination';
 import '@gemeente-denhaag/pagination/index.css';
+import { ContactTimeline } from '@gemeente-denhaag/contact-timeline';
+import type { ContactTimelineProps } from '@gemeente-denhaag/contact-timeline';
+import '@gemeente-denhaag/contact-timeline/index.css';
 import { Status } from '@gemeente-denhaag/process-steps';
 import type { StatusProps } from '@gemeente-denhaag/process-steps';
 import { StatusBadge, UnorderedList, UnorderedListItem } from '@utrecht/component-library-react/dist/css-module';
@@ -66,6 +69,37 @@ export const DENHAAG_PROGRESS_LIST_STEPS: StatusProps['steps'] = [
     title: 'Maatregelen zijn uitgevoerd',
   },
 ];
+
+export const DENHAAG_CONTACT_TIMELINE_PROPS: ContactTimelineProps = {
+  collapsible: true,
+  expandedItems: ['parkeervergunning-vraag'],
+  labels: { today: 'Vandaag', yesterday: 'Gisteren' },
+  locale: 'nl-NL',
+  items: [
+    {
+      id: 'parkeervergunning-besluit',
+      title: 'Besluit parkeervergunning verstuurd',
+      channel: 'E-mail',
+      isoDate: '2026-03-12T09:30:00+01:00',
+      sender: 'Team Parkeren',
+      description: 'Uw parkeervergunning is toegekend. De vergunning gaat in op 1 april 2026.',
+    },
+    {
+      id: 'parkeervergunning-vraag',
+      title: 'Vraag over uw aanvraag',
+      channel: 'Telefoon',
+      isoDate: '2026-03-04T14:15:00+01:00',
+      sender: 'Klantcontactcentrum',
+      description: 'U belde met een vraag over de wachttijd voor een parkeervergunning in uw gebied.',
+    },
+    {
+      id: 'parkeervergunning-aanvraag',
+      title: 'Aanvraag parkeervergunning ontvangen',
+      channel: 'Website',
+      isoDate: '2026-02-26T10:00:00+01:00',
+    },
+  ],
+};
 
 export const DENHAAG_COMPONENT_STORIES: ComponentStory[] = [
   {
@@ -291,6 +325,42 @@ export const DENHAAG_COMPONENT_STORIES: ComponentStory[] = [
         'denhaag.rich-text.confidant.margin-block-end',
         'denhaag.rich-text.friend.margin-block-end',
         'denhaag.rich-text.stranger.margin-block-end',
+      ],
+    },
+  },
+  {
+    storyId: 'react-denhaag-contact-timeline--default',
+    component: 'denhaag-contact-timeline',
+    group: STORY_GROUPS['CONTACT_TIMELINE'],
+    name: 'Den Haag Contact Timeline',
+    render: () => <ContactTimeline {...DENHAAG_CONTACT_TIMELINE_PROPS} />,
+    detectTokens: {
+      anyOf: [
+        'denhaag.contact-timeline.step.details.desktop.margin-inline-start',
+        'denhaag.contact-timeline.step.details.file.margin-block-end',
+        'denhaag.contact-timeline.step.details.file.margin-block-start',
+        'denhaag.contact-timeline.step.details.file.mobile.margin-block-end',
+        'denhaag.contact-timeline.step.details.mobile.margin-inline-start',
+        'denhaag.contact-timeline.step.details.sender.font.size',
+        'denhaag.contact-timeline.step.details.sender.font.weight',
+        'denhaag.contact-timeline.step.details.sender.margin-block-start',
+        'denhaag.contact-timeline.step.distance',
+        'denhaag.contact-timeline.step.header.channel.width',
+        'denhaag.contact-timeline.step.header.date.width',
+        'denhaag.contact-timeline.step.header.font-size',
+        'denhaag.contact-timeline.step.header.line-height',
+        'denhaag.contact-timeline.step.header.toggle.active.color',
+        'denhaag.contact-timeline.step.header.toggle.focus.color',
+        'denhaag.contact-timeline.step.header.toggle.gap',
+        'denhaag.contact-timeline.step.header.toggle.hover.color',
+        'denhaag.contact-timeline.step.marker.align-items',
+        'denhaag.contact-timeline.step.marker.connector.bottom',
+        'denhaag.contact-timeline.step.marker.connector.desktop.margin-inline-start',
+        'denhaag.contact-timeline.step.marker.connector.mobile.margin-inline-start',
+        'denhaag.contact-timeline.step.meta.gap',
+        'denhaag.contact-timeline.step.meta.marker.color',
+        'denhaag.contact-timeline.step.meta.marker.size',
+        'denhaag.contact-timeline.step.padding-block-end',
       ],
     },
   },
