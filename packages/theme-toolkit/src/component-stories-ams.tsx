@@ -30,6 +30,7 @@ import {
   Column,
   FieldSet,
   Pagination,
+  Logo,
 } from '@amsterdam/design-system-react';
 
 import {
@@ -770,6 +771,22 @@ export const AMS_COMPONENT_STORIES: ComponentStory[] = [
     ),
     detectTokens: {
       anyOf: ['ams.space.l', 'ams.space.m', 'ams.space.s', 'ams.space.xl', 'ams.space.xs'],
+    },
+  },
+  {
+    storyId: 'react-ams-logo--default',
+    component: 'ams-logo',
+    group: STORY_GROUPS['LOGO'],
+    name: 'Amsterdam Logo',
+    render: () => <Logo brand="amsterdam" />,
+    detectTokens: {
+      anyOf: [
+        'ams.logo.block-size',
+        'ams.logo.emblem.color',
+        'ams.logo.min-block-size',
+        'ams.logo.subsite.color',
+        'ams.logo.title.color',
+      ],
     },
   },
 ];

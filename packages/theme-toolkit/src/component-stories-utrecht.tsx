@@ -74,6 +74,8 @@ import {
   Image,
   ButtonGroup as ActionGroup,
   RichText,
+  Logo,
+  LogoImage,
 } from '@utrecht/component-library-react/dist/css-module';
 import { Root } from '@utrecht/root-react/css';
 import { PageBody } from '@utrecht/page-body-react/css';
@@ -3748,6 +3750,25 @@ export const UTRECHT_COMPONENT_STORIES: ComponentStory[] = [
         'utrecht.rich-text.confidant.margin-block-end',
         'utrecht.rich-text.friend.margin-block-end',
         'utrecht.rich-text.stranger.margin-block-end',
+      ],
+    },
+  },
+  {
+    storyId: 'react-utrecht-logo--default',
+    component: 'utrecht-logo',
+    group: STORY_GROUPS['LOGO'],
+    name: 'Utrecht Logo',
+    render: () => (
+      <Logo>
+        <LogoImage />
+      </Logo>
+    ),
+    detectTokens: {
+      anyOf: [
+        'utrecht.logo.max-block-size',
+        'utrecht.logo.max-inline-size',
+        'utrecht.logo.min-block-size',
+        'utrecht.logo.min-inline-size',
       ],
     },
   },
