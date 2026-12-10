@@ -1,5 +1,11 @@
 # @nl-design-system-unstable/groningen-design-tokens
 
+## 8.1.1
+
+### Patch Changes
+
+- d88a611: De Open Formulieren CSS-extensie (`openforms.scss`) wordt niet meer geïmporteerd in `gpp-woo.scss`.
+
 ## 8.1.0
 
 ### Minor Changes
