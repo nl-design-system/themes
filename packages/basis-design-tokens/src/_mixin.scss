@@ -1,0 +1,92 @@
+// Fluid design tokens
+
+// A fluid token is a value between its `min` and `max` design token, based on the inline size of the viewport:
+// - at or below `--basis-fluid-min-inline-size` (default `320px`) the token equals `min`
+// - at or above `--basis-fluid-max-inline-size` (default `1280px`) the token equals `max`
+// - in between it scales linearly
+
+// Only include a category when the theme defines the `min` and `max` tokens for it,
+// otherwise the `calc()` is invalid and the token is lost.
+
+$basis-design-tokens-fluid-space-categories: inline, block, column, row;
+$basis-design-tokens-fluid-space-sizes: 2xs, xs, sm, md, lg, xl, 2xl, 3xl, 4xl, 5xl, 6xl;
+$basis-design-tokens-fluid-font-sizes: sm, md, lg, xl, 2xl, 3xl, 4xl;
+$basis-design-tokens-fluid-sizes: 5xs, 4xs, 3xs, 2xs, xs, sm, md, lg, xl, 2xl;
+$basis-design-tokens-fluid-icon-sizes: sm, md, lg, xl, 2xl, 3xl, 4xl;
+
+// `--basis-{prefix}-{size}` becomes a value between `--basis-{prefix}-min-{size}` and `--basis-{prefix}-max-{size}`.
+@mixin basis-design-tokens-fluid-token($prefix, $size) {
+  --basis-#{$prefix}-#{$size}: calc(
+    var(--basis-#{$prefix}-min-#{$size}) +
+      (var(--basis-#{$prefix}-max-#{$size}) - var(--basis-#{$prefix}-min-#{$size})) * var(--_basis-fluid-scale)
+  );
+}
+
+// Calculates `--_basis-fluid-scale`: a number from 0 to 1, for the viewport inline size
+// between `--basis-fluid-min-inline-size` and `--basis-fluid-max-inline-size`.
+// `tan(atan2(<length>, 1px))` converts a length to a unitless number of pixels.
+// `vi` is used instead of `vw`: like `inline-size` and other logical properties, `vi` is based on the `inline` axis,
+// instead of making assumptions about the text direction.
+@mixin basis-design-tokens-fluid-viewport {
+  --_basis-fluid-min-inline-size: tan(atan2(var(--basis-fluid-min-inline-size, 320px), 1px));
+  --_basis-fluid-max-inline-size: tan(atan2(var(--basis-fluid-max-inline-size, 1280px), 1px));
+  --_basis-fluid-size: tan(atan2(100vi, 1px));
+  --_basis-fluid-scale: calc(
+    (
+        clamp(var(--_basis-fluid-min-inline-size), var(--_basis-fluid-size), var(--_basis-fluid-max-inline-size)) - var(
+            --_basis-fluid-min-inline-size
+          )
+      ) /
+      (var(--_basis-fluid-max-inline-size) - var(--_basis-fluid-min-inline-size))
+  );
+}
+
+@mixin basis-design-tokens-fluid-space-tokens {
+  @each $category in $basis-design-tokens-fluid-space-categories {
+    @each $size in $basis-design-tokens-fluid-space-sizes {
+      @include basis-design-tokens-fluid-token("space-#{$category}", $size);
+    }
+  }
+}
+
+@mixin basis-design-tokens-fluid-text-tokens {
+  @each $size in $basis-design-tokens-fluid-font-sizes {
+    @include basis-design-tokens-fluid-token("text-font-size", $size);
+  }
+}
+
+@mixin basis-design-tokens-fluid-size-tokens {
+  @each $size in $basis-design-tokens-fluid-sizes {
+    @include basis-design-tokens-fluid-token("size", $size);
+  }
+
+  @each $size in $basis-design-tokens-fluid-icon-sizes {
+    @include basis-design-tokens-fluid-token("size-icon", $size);
+  }
+}
+
+// Fluid `basis.space.{inline,block,column,row}.*` tokens.
+@mixin basis-design-tokens-fluid-space {
+  @include basis-design-tokens-fluid-viewport;
+  @include basis-design-tokens-fluid-space-tokens;
+}
+
+// Fluid `basis.text.font-size.*` tokens.
+@mixin basis-design-tokens-fluid-text {
+  @include basis-design-tokens-fluid-viewport;
+  @include basis-design-tokens-fluid-text-tokens;
+}
+
+// Fluid `basis.size.*` and `basis.size.icon.*` tokens.
+@mixin basis-design-tokens-fluid-size {
+  @include basis-design-tokens-fluid-viewport;
+  @include basis-design-tokens-fluid-size-tokens;
+}
+
+// All fluid tokens. Requires the theme to define every `min` and `max` token for space, font-size and size.
+@mixin basis-design-tokens-fluid {
+  @include basis-design-tokens-fluid-viewport;
+  @include basis-design-tokens-fluid-space-tokens;
+  @include basis-design-tokens-fluid-text-tokens;
+  @include basis-design-tokens-fluid-size-tokens;
+}
