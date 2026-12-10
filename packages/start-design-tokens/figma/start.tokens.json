@@ -14161,10 +14161,6 @@
           "$type": "color",
           "$value": "{basis.form-control.color}"
         },
-        "column-gap": {
-          "$type": "dimension",
-          "$value": "{basis.space.text.lg}"
-        },
         "font-family": {
           "$type": "fontFamilies",
           "$value": "{basis.form-control.font-family}"
@@ -14201,37 +14197,43 @@
           "$type": "dimension",
           "$value": "{basis.form-control.padding-inline-start}"
         },
+        "autocomplete-button": {
+          "inline-size": {
+            "$type": "dimension",
+            "$value": "{basis.pointer-target.min-inline-size}"
+          }
+        },
         "value": {
           "xs": {
-            "max-inline-size": {
+            "inline-size": {
               "$type": "dimension",
               "$value": "96px",
               "$description": "10ch"
             }
           },
           "sm": {
-            "max-inline-size": {
+            "inline-size": {
               "$type": "dimension",
               "$value": "134px",
               "$description": "14ch"
             }
           },
           "md": {
-            "max-inline-size": {
+            "inline-size": {
               "$type": "dimension",
               "$value": "192px",
               "$description": "20ch"
             }
           },
           "lg": {
-            "max-inline-size": {
+            "inline-size": {
               "$type": "dimension",
               "$value": "307px",
               "$description": "32ch"
             }
           },
           "xl": {
-            "max-inline-size": {
+            "inline-size": {
               "$type": "dimension",
               "$value": "460px",
               "$description": "48ch"
