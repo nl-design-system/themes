@@ -39,6 +39,12 @@ Voor icon size baseert deze zich op {basis.space.space-type.max.WAARDE} * {basis
 
 Er is voor gekozen de door nl ds kernteam voorgestelde rekensom in eerste instantie aan te houden. 
 
-ekensom in description toegevoegd
+Rekensom in description toegevoegd
 
+**Pre-sets**
 
+Preset voor Viewpoint large toegevoegd met bijbehorende tokens
+
+Preset voor Information dense toegevoegd met bijbehorende tokens 
+
+Preset dark modus aangepast, zodat deze in lijn is met bovenstaande presets
