@@ -2,6 +2,7 @@ import { ComponentStories } from '@nl-design-system-unstable/theme-toolkit/src/C
 import type { Meta, StoryObj } from '@storybook/react-vite';
 import config from '../src/config.json';
 import tokens from '../dist/list.json';
+import '@nl-design-system-unstable/basis-design-tokens/dist/index.css';
 
 const meta = {
   title: 'Start Thema',
@@ -84,5 +85,13 @@ export const ComponentsDarkModePage4: Story = {
   args: {
     theme: `${config.prefix}-theme ${config.prefix}-theme--color-scheme-dark`,
     start: 151,
+  },
+};
+
+export const ComponentsFluid: Story = {
+  name: 'Components (fluid design tokens)',
+  parameters: { chromatic: { disableSnapshot: true } },
+  args: {
+    theme: `${config.prefix}-theme basis-design-tokens basis-design-tokens--fluid`,
   },
 };
