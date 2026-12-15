@@ -47,6 +47,7 @@ export const STORY_GROUPS: { [index: string]: string } = {
   MARK: 'Mark',
   MODAL_DIALOG: 'Modal Dialog',
   NOTE: 'Note',
+  ORDERED_LIST: 'Ordered List',
   PAGE_BODY: 'Page Body',
   PAGE_FOOTER: 'Page Footer',
   PAGE_HEADER: 'Page Header',
@@ -65,6 +66,7 @@ export const STORY_GROUPS: { [index: string]: string } = {
   TASK_NAVIGATION: 'Task Navigation',
   TEXTAREA: 'Textarea',
   TEXTBOX: 'Textbox',
+  UNORDERED_LIST: 'Unordered List',
 };
 
 export interface ComponentStory {

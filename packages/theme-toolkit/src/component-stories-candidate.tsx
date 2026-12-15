@@ -11,8 +11,10 @@ import { Heading } from '@nl-design-system-candidate/heading-react/css';
 import { Link } from '@nl-design-system-candidate/link-react/css';
 import { Mark } from '@nl-design-system-candidate/mark-react/css';
 import { NumberBadge } from '@nl-design-system-candidate/number-badge-react/css';
+import { OrderedList, OrderedListItem } from '@nl-design-system-candidate/ordered-list-react';
 import { Paragraph } from '@nl-design-system-candidate/paragraph-react/css';
 import { SkipLink } from '@nl-design-system-candidate/skip-link-react/css';
+import { UnorderedList, UnorderedListItem } from '@nl-design-system-candidate/unordered-list-react';
 
 export const CANDIDATE_COMPONENT_STORIES: ComponentStory[] = [
   {
@@ -1298,6 +1300,67 @@ export const CANDIDATE_COMPONENT_STORIES: ComponentStory[] = [
         'nl.form-field-error-message.margin-block-start',
         'nl.form-field-error-message.icon.color',
         'nl.form-field-error-message.icon.size',
+      ],
+    },
+  },
+  {
+    storyId: 'react-nl-ordered-list--default',
+    component: 'nl-ordered-list',
+    group: STORY_GROUPS['ORDERED_LIST'],
+    name: 'Candidate Ordered List: Default',
+    render: () => (
+      <OrderedList>
+        <OrderedListItem>Paspoortfoto, niet ouder dan 6 maanden</OrderedListItem>
+        <OrderedListItem>Je oude paspoort</OrderedListItem>
+        <OrderedListItem>Je afspraakbevestiging</OrderedListItem>
+      </OrderedList>
+    ),
+    detectTokens: {
+      anyOf: [
+        'nl.ordered-list.color',
+        'nl.ordered-list.font-family',
+        'nl.ordered-list.font-size',
+        'nl.ordered-list.line-height',
+        'nl.ordered-list.margin-block-end',
+        'nl.ordered-list.margin-block-start',
+        'nl.ordered-list.padding-inline-start',
+        'nl.ordered-list.item.margin-block-end',
+        'nl.ordered-list.item.margin-block-start',
+        'nl.ordered-list.item.padding-inline-start',
+        'nl.ordered-list.marker.color',
+        'nl.ordered-list.marker.font-weight',
+      ],
+    },
+  },
+  {
+    storyId: 'react-nl-unordered-list--default',
+    component: 'nl-unordered-list',
+    group: STORY_GROUPS['UNORDERED_LIST'],
+    name: 'Candidate Unordered List: Default',
+    render: () => (
+      <UnorderedList>
+        <UnorderedListItem>
+          Kinderen jonger dan 12 jaar hebben toestemming nodig bij de aanvraag van een ID-kaart.
+        </UnorderedListItem>
+        <UnorderedListItem>
+          Kinderen jonger dan 18 jaar hebben toestemming nodig bij de aanvraag van een paspoort.
+        </UnorderedListItem>
+        <UnorderedListItem>Uw kind komt zelf mee naar de afspraak voor het aanvragen en ophalen.</UnorderedListItem>
+      </UnorderedList>
+    ),
+    detectTokens: {
+      anyOf: [
+        'nl.unordered-list.color',
+        'nl.unordered-list.font-family',
+        'nl.unordered-list.font-size',
+        'nl.unordered-list.line-height',
+        'nl.unordered-list.margin-block-end',
+        'nl.unordered-list.margin-block-start',
+        'nl.unordered-list.padding-inline-start',
+        'nl.unordered-list.item.margin-block-end',
+        'nl.unordered-list.item.margin-block-start',
+        'nl.unordered-list.item.padding-inline-start',
+        'nl.unordered-list.marker.color',
       ],
     },
   },
