@@ -1,5 +1,5 @@
 ---
-"@nl-design-system-unstable/ma-design-tokens": major
+"@nl-design-system-community/ma-design-tokens": major
 ---
 
 De volgende Basis-tokens zijn verwijderd:
