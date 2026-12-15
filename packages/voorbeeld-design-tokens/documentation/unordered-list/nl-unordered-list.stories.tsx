@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from '@storybook/react-vite';
-import { FormFieldDescription } from '@nl-design-system-candidate/unordered-list-react/css';
+import { UnorderedList } from '@nl-design-system-candidate/unordered-list-react/css';
 import * as Stories from '@nl-design-system-candidate/unordered-list-docs/stories/unordered-list.stories';
 import reactMeta from '@nl-design-system-candidate/unordered-list-docs/stories/unordered-list.react.meta';
 
@@ -14,14 +14,14 @@ const meta = {
       disable: true,
     },
   },
-} satisfies Meta<typeof FormFieldDescription>;
+} satisfies Meta<typeof UnorderedList>;
 
 type Story = StoryObj<typeof meta>;
 
 export default meta;
 
 export const VoorbeeldTheme: Story = {
-  ...Stories.FormFieldDescription,
+  ...Stories.UnorderedList,
   name: 'Voorbeeld theme',
   parameters: {
     theme: 'voorbeeld-theme',
@@ -29,7 +29,7 @@ export const VoorbeeldTheme: Story = {
 };
 
 export const StartTheme: Story = {
-  ...Stories.FormFieldDescription,
+  ...Stories.UnorderedList,
   name: 'Start theme',
   parameters: {
     theme: 'start-theme',
