@@ -6,6 +6,9 @@ importers:
   .:
     configDependencies: {}
     packageManagerDependencies:
+      '@pnpm/exe':
+        specifier: 12.28.0
+        version: 12.28.0
       pnpm:
         specifier: 12.28.0
         version: 12.28.0
@@ -100,6 +103,10 @@ packages:
     cpu: [x64]
     os: [win32]
 
+  '@pnpm/exe@12.28.0':
+    resolution: {integrity: sha512-gx04wtHmx/pKPSoF+bE5PDS0CGpS+GLfPePAVIndgysNL3O1YDkta7NM8IXIhA7vigQ5ezB8jDHZCrIrxRz6pA==}
+    engines: {node: '>=18'}
+    hasBin: true
 
   pnpm@12.28.0:
     resolution: {integrity: sha512-Hb5zvDuXWpKAPLWLXmXnYawi5gmQ5rxbXYm3PfYW7sdKruX4MpDd1ij+wpiP6Gn7+4gRf2iiyGxdElvatzITaQ==}
@@ -156,6 +163,24 @@ snapshots:
   '@pnpm/exe.win32-x64@12.28.0':
     optional: true
 
+  '@pnpm/exe@12.28.0':
+    optionalDependencies:
+      '@pnpm/exe.android-arm64': 12.28.0
+      '@pnpm/exe.android-x64': 12.28.0
+      '@pnpm/exe.darwin-arm64': 12.28.0
+      '@pnpm/exe.darwin-x64': 12.28.0
+      '@pnpm/exe.freebsd-x64': 12.28.0
+      '@pnpm/exe.linux-arm64': 12.28.0
+      '@pnpm/exe.linux-arm64-musl': 12.28.0
+      '@pnpm/exe.linux-loong64': 12.28.0
+      '@pnpm/exe.linux-ppc64': 12.28.0
+      '@pnpm/exe.linux-riscv64': 12.28.0
+      '@pnpm/exe.linux-s390x': 12.28.0
+      '@pnpm/exe.linux-x64': 12.28.0
+      '@pnpm/exe.linux-x64-musl': 12.28.0
+      '@pnpm/exe.netbsd-x64': 12.28.0
+      '@pnpm/exe.win32-arm64': 12.28.0
+      '@pnpm/exe.win32-x64': 12.28.0
 
   pnpm@12.28.0:
     optionalDependencies:
@@ -1244,6 +1269,9 @@ importers:
       '@utrecht/radio-button-css':
         specifier: 1.5.0
         version: 1.5.0
+      '@utrecht/radio-group-react':
+        specifier: 1.0.17
+        version: 1.0.17(@babel/runtime@7.25.0)(react-dom@19.3.0(react@19.3.0))
       '@utrecht/root-react':
         specifier: 1.0.16
         version: 1.0.16(@babel/runtime@7.25.0)(react-dom@19.3.0(react@19.3.0))
@@ -1563,6 +1591,9 @@ importers:
       '@utrecht/page-layout-react':
         specifier: 1.0.12
         version: 1.0.12(@babel/runtime@7.29.10)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      '@utrecht/radio-group-react':
+        specifier: 1.0.17
+        version: 1.0.17(@babel/runtime@7.29.10)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
       '@utrecht/root-react':
         specifier: 1.0.16
         version: 1.0.16(@babel/runtime@7.29.10)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
@@ -5441,9 +5472,6 @@ packages:
   '@types/estree@1.0.5':
     resolution: {integrity: sha512-/kYRxGDLWzHOB7q+wtSUQlFrtcdUccpfy+X+9iMBpHK8QLLhx2wIPYuS5DYtR9Wa/YlZAbIovy7qVdB1Aq6Lyw==}
 
-  '@types/estree@1.0.8':
-    resolution: {integrity: sha512-dWHzHa2WqEXI/O1E9OjrocMTKJl2mSrEolh1Iomrv6U+JuNwaHXsXx9bLu5gG7BUWFIN0skIQJQ/L1rIex4X6w==}
-
   '@types/graceful-fs@4.1.9':
     resolution: {integrity: sha512-olP3sd1qOEe5dXTSaFvQG+02VdRXcdytWLAZsAq1PecU8uqQAhkrnbli7DagjtXKW/Bl7YJbUsa8MPcuc8LHEQ==}
 
@@ -6805,6 +6833,13 @@ packages:
       '@babel/runtime': '*'
       react: '18'
       react-dom: '18'
+
+  '@utrecht/radio-group-react@1.0.17':
+    resolution: {integrity: sha512-4NzFLZmL6YzzYjbhr4bs+C6BKCpsanKcQmAaqULKLVyxvo+/b2GiZJh5knQ0WUnYteZO8M47Ho2q10vNO8aQ/g==}
+    peerDependencies:
+      '@babel/runtime': '*'
+      react: ^18.0.0 || ^19.0.0
+      react-dom: ^18.0.0 || ^19.0.0
 
   '@utrecht/rich-text-css@2.0.1':
     resolution: {integrity: sha512-rpRXWSoaKL/DGAvTTjkniqsDiyOTJajie7OpZu+bQO+QkTxDiZqxUs0YLeA0aOE4TuKSLXMt45OxLxwXIvec3g==}
@@ -13447,7 +13482,7 @@ snapshots:
 
   '@rollup/pluginutils@5.1.0(rollup@4.19.2)':
     dependencies:
-      '@types/estree': 1.0.8
+      '@types/estree': 1.0.11
       estree-walker: 2.0.2
       picomatch: 2.3.1
     optionalDependencies:
@@ -13780,7 +13815,7 @@ snapshots:
 
   '@types/acorn@4.0.6':
     dependencies:
-      '@types/estree': 1.0.8
+      '@types/estree': 1.0.11
 
   '@types/aria-query@5.0.4': {}
 
@@ -13836,13 +13871,11 @@ snapshots:
 
   '@types/estree-jsx@1.0.0':
     dependencies:
-      '@types/estree': 1.0.8
+      '@types/estree': 1.0.11
 
   '@types/estree@1.0.11': {}
 
   '@types/estree@1.0.5': {}
-
-  '@types/estree@1.0.8': {}
 
   '@types/graceful-fs@4.1.9':
     dependencies:
@@ -16322,6 +16355,33 @@ snapshots:
       react: 19.3.0
       react-dom: 19.3.0(react@19.3.0)
 
+  '@utrecht/radio-group-react@1.0.17(@babel/runtime@7.25.0)(react-dom@19.3.0(react@19.3.0))':
+    dependencies:
+      '@babel/runtime': 7.25.0
+      '@utrecht/fieldset-react': 1.0.13(@babel/runtime@7.25.0)(react-dom@19.3.0(react@19.3.0))
+      '@utrecht/form-field-css': 3.0.1
+      '@utrecht/form-field-description-react': 1.0.12(@babel/runtime@7.25.0)(react-dom@19.3.0(react@19.3.0))
+      '@utrecht/form-field-error-message-react': 1.0.12(@babel/runtime@7.25.0)(react-dom@19.3.0(react@19.3.0))
+      '@utrecht/form-field-react': 2.0.0(@babel/runtime@7.25.0)(react-dom@19.3.0(react@19.3.0))
+      '@utrecht/form-label-react': 1.0.12(@babel/runtime@7.25.0)(react-dom@19.3.0(react@19.3.0))
+      '@utrecht/radio-button-react': 1.0.13(@babel/runtime@7.25.0)(react-dom@19.3.0(react@19.3.0))
+      clsx: 2.1.1
+      react-dom: 19.3.0(react@19.3.0)
+
+  '@utrecht/radio-group-react@1.0.17(@babel/runtime@7.29.10)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)':
+    dependencies:
+      '@babel/runtime': 7.29.10
+      '@utrecht/fieldset-react': 1.0.13(@babel/runtime@7.29.10)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      '@utrecht/form-field-css': 3.0.1
+      '@utrecht/form-field-description-react': 1.0.12(@babel/runtime@7.29.10)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      '@utrecht/form-field-error-message-react': 1.0.12(@babel/runtime@7.29.10)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      '@utrecht/form-field-react': 2.0.0(@babel/runtime@7.29.10)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      '@utrecht/form-label-react': 1.0.12(@babel/runtime@7.29.10)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      '@utrecht/radio-button-react': 1.0.13(@babel/runtime@7.29.10)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      clsx: 2.1.1
+      react: 19.3.0
+      react-dom: 19.3.0(react@19.3.0)
+
   '@utrecht/rich-text-css@2.0.1': {}
 
   '@utrecht/rich-text-css@2.1.0': {}
@@ -17798,7 +17858,7 @@ snapshots:
 
   estree-walker@3.0.3:
     dependencies:
-      '@types/estree': 1.0.8
+      '@types/estree': 1.0.11
 
   esutils@2.0.3: {}
 
@@ -19321,7 +19381,7 @@ snapshots:
 
   micromark-extension-mdx-expression@3.0.0:
     dependencies:
-      '@types/estree': 1.0.8
+      '@types/estree': 1.0.11
       devlop: 1.1.0
       micromark-factory-mdx-expression: 2.0.1
       micromark-factory-space: 2.0.0
@@ -19333,7 +19393,7 @@ snapshots:
   micromark-extension-mdx-jsx@3.0.0:
     dependencies:
       '@types/acorn': 4.0.6
-      '@types/estree': 1.0.8
+      '@types/estree': 1.0.11
       devlop: 1.1.0
       estree-util-is-identifier-name: 3.0.0
       micromark-factory-mdx-expression: 2.0.1
@@ -19349,7 +19409,7 @@ snapshots:
 
   micromark-extension-mdxjs-esm@3.0.0:
     dependencies:
-      '@types/estree': 1.0.8
+      '@types/estree': 1.0.11
       devlop: 1.1.0
       micromark-core-commonmark: 2.0.0
       micromark-util-character: 2.1.0
@@ -19385,7 +19445,7 @@ snapshots:
 
   micromark-factory-mdx-expression@2.0.1:
     dependencies:
-      '@types/estree': 1.0.8
+      '@types/estree': 1.0.11
       devlop: 1.1.0
       micromark-util-character: 2.1.0
       micromark-util-events-to-acorn: 2.0.2
@@ -19449,7 +19509,7 @@ snapshots:
   micromark-util-events-to-acorn@2.0.2:
     dependencies:
       '@types/acorn': 4.0.6
-      '@types/estree': 1.0.8
+      '@types/estree': 1.0.11
       '@types/unist': 3.0.2
       devlop: 1.1.0
       estree-util-visit: 2.0.0
@@ -20666,7 +20726,7 @@ snapshots:
       '@vitest/expect': 3.2.4
       '@vitest/spy': 3.2.4
       '@webcontainer/env': 1.1.1
-      esbuild: 0.23.1
+      esbuild: 0.28.2
       jsonc-parser: 3.3.1
       open: 10.2.0
       oxc-parser: 0.127.0

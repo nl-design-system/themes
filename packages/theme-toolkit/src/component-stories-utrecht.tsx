@@ -85,6 +85,7 @@ import { Listbox, ListboxOption } from '@utrecht/listbox-react/css';
 import { Note } from '@utrecht/note-react/css';
 import { CustomizableTextInput } from '@utrecht/customizable-text-input-react/css';
 import { CheckboxGroup } from '@utrecht/checkbox-group-react/css';
+import { RadioGroup } from '@utrecht/radio-group-react/css';
 import { clsx } from 'clsx';
 
 const Blockquote = ({ children }: PropsWithChildren) => <div className="utrecht-blockquote">{children}</div>;
@@ -3769,6 +3770,38 @@ export const UTRECHT_COMPONENT_STORIES: ComponentStory[] = [
         'utrecht.logo.max-inline-size',
         'utrecht.logo.min-block-size',
         'utrecht.logo.min-inline-size',
+      ],
+    },
+  },
+  {
+    storyId: 'react-utrecht-radio-group--default',
+    component: 'utrecht-radio-group',
+    group: STORY_GROUPS['RADIO_GROUP'],
+    name: 'Utrecht Radio Group',
+    render: () => (
+      <RadioGroup
+        label="Voor welk voertuig vraagt u een parkeervergunning aan?"
+        description="U kunt per aanvraag één voertuig kiezen."
+        name="voertuig"
+        options={[
+          { value: 'auto', label: 'Personenauto', defaultChecked: true },
+          { value: 'motor', label: 'Motor' },
+          { value: 'bestelauto', label: 'Bestelauto' },
+        ]}
+      />
+    ),
+    detectTokens: {
+      anyOf: [
+        'utrecht.form-fieldset.legend.color',
+        'utrecht.form-fieldset.legend.font-family',
+        'utrecht.form-fieldset.legend.font-size',
+        'utrecht.form-fieldset.legend.font-weight',
+        'utrecht.form-fieldset.legend.line-height',
+        'utrecht.form-fieldset.legend.margin-block-end',
+        'utrecht.form-fieldset.legend.margin-block-start',
+        'utrecht.form-fieldset.margin-block-end',
+        'utrecht.form-fieldset.margin-block-start',
+        'utrecht.form-label.radio.font-weight',
       ],
     },
   },
