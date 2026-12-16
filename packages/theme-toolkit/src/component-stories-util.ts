@@ -55,6 +55,7 @@ export const STORY_GROUPS: { [index: string]: string } = {
   PARAGRAPH: 'Paragraph',
   PASSWORD_INPUT: 'Password Input',
   RADIO_BUTTON: 'Radio Button',
+  RADIO_GROUP: 'Radio Group',
   RICH_TEXT_CONTENT: 'Rich Text Content',
   ROOT: 'Root',
   SELECT: 'Select',
