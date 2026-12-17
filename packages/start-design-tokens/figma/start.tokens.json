@@ -6278,7 +6278,10 @@
           },
           "max-inline-size": {
             "$type": "dimension",
-            "$value": "none"
+            "$value": "none",
+            "$extensions": {
+              "nl.nldesignsystem.lint-ignore": "valid-token-value"
+            }
           },
           "body": {
             "padding-block-start": {
@@ -9805,7 +9808,10 @@
         "max-block-size": {
           "$type": "dimension",
           "$value": "80vh",
-          "$description": "[code-only]"
+          "$description": "[code-only]",
+          "$extensions": {
+            "nl.nldesignsystem.lint-ignore": "valid-token-value"
+          }
         },
         "max-inline-size": {
           "$type": "dimension",
@@ -13674,7 +13680,10 @@
         "width": {
           "$type": "dimension",
           "$value": "100%",
-          "$description": "[code-only]"
+          "$description": "[code-only]",
+          "$extensions": {
+            "nl.nldesignsystem.lint-ignore": "valid-token-value"
+          }
         },
         "tab": {
           "background-color": {
