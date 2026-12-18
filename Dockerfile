@@ -1,4 +1,4 @@
-FROM node:26.15.0-alpine
+FROM node:26.15.1-alpine
 
 ARG TZ=Europe/Amsterdam
 ENV TZ Europe/Amsterdam
