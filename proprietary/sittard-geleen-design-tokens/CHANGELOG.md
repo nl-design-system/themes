@@ -1,5 +1,11 @@
 # @nl-design-system-community/sittard-geleen-design-tokens
 
+## 2.1.0
+
+### Minor Changes
+
+- 175361d: `sittard-geleen-nl-font.css` toegevoegd: laadt de Roobert-fonts vanaf sittard-geleen.nl. Alleen bedoeld voor Sittard-Geleen.
+
 ## 2.0.0
 
 ### Major Changes
