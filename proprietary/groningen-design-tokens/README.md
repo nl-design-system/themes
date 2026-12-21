@@ -28,6 +28,16 @@ GPP Woo gebruikt een apart themabestand met de klasse `gpp-woo-theme`. Daarin zi
 />
 ```
 
+### Content Security Policy
+
+Staat de Content Security Policy (CSP) van je omgeving geen externe stylesheets toe? Dan werkt de link naar `unpkg.com` hierboven niet. Zet `theme.css` in dat geval op je eigen domein en gebruik die URL.
+
+Het Roboto-lettertype komt van Google Fonts. Sta daarvoor dit domein toe in `font-src`:
+
+```text
+font-src 'self' https://fonts.gstatic.com;
+```
+
 ## Roboto font
 
 Laad het Roboto-lettertype van Google Fonts met `dist/font.css`:

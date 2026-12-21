@@ -66,8 +66,7 @@ const build = async () => {
   const gppWooOverrides = await readFile('./src/_gpp-woo-overrides.css', 'utf-8');
   await appendFile('dist/gpp-woo/theme.css', `\n${gppWooOverrides}`);
 
-  // GPP-Woo loads the Roboto font with its theme. An `@import` only works at the start of a
-  // stylesheet, so put the font import before the theme.
+  // GPP-Woo loads the Roboto font with its theme, so put the `@font-face` rules before the theme.
   const font = await readFile('./src/font.scss', 'utf-8');
   const gppWooTheme = await readFile('dist/gpp-woo/theme.css', 'utf-8');
   await writeFile('dist/gpp-woo/theme.css', `${font}\n${gppWooTheme}`);
