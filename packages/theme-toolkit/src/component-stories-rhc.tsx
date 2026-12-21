@@ -5,6 +5,8 @@ import {
   Drawer,
   FormFieldCheckboxGroup,
   FormFieldCheckboxOption,
+  FormFieldRadio,
+  FormFieldRadioGroup,
   Heading,
   LanguageNavigationContent,
   LanguageNavigationItem,
@@ -118,5 +120,24 @@ export const RHC_COMPONENT_STORIES = [
         </LanguageNavigationContent>
       </LanguageNavigationRoot>
     ),
+  },
+  {
+    storyId: 'react-rhc-radio-group--default',
+    component: 'rhc-radio-group',
+    group: STORY_GROUPS['RADIO_GROUP'],
+    name: 'Rijkshuisstijl Radio Group',
+    render: () => (
+      <FormFieldRadioGroup
+        label="Voor welk voertuig vraagt u een parkeervergunning aan?"
+        description="U kunt per aanvraag één voertuig kiezen."
+      >
+        <FormFieldRadio name="rhc-voertuig" value="auto" label="Personenauto" defaultChecked />
+        <FormFieldRadio name="rhc-voertuig" value="motor" label="Motor" />
+        <FormFieldRadio name="rhc-voertuig" value="bestelauto" label="Bestelauto" />
+      </FormFieldRadioGroup>
+    ),
+    detectTokens: {
+      anyOf: ['rhc.radio-group.padding-block-end', 'rhc.radio-group.padding-block-start', 'rhc.radio-group.row-gap'],
+    },
   },
 ];
