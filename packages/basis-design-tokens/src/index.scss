@@ -1,0 +1,21 @@
+@use "mixin" as *;
+
+// Usage: `<html class="example-theme basis-design-tokens basis-design-tokens--fluid">`
+// Two classes are used for each selector, so the fluid tokens override the tokens of
+// a theme class on the same element, regardless of the order of the stylesheets.
+
+.basis-design-tokens.basis-design-tokens--fluid {
+  @include basis-design-tokens-fluid;
+}
+
+.basis-design-tokens.basis-design-tokens--fluid-space {
+  @include basis-design-tokens-fluid-space;
+}
+
+.basis-design-tokens.basis-design-tokens--fluid-text {
+  @include basis-design-tokens-fluid-text;
+}
+
+.basis-design-tokens.basis-design-tokens--fluid-size {
+  @include basis-design-tokens-fluid-size;
+}
