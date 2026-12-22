@@ -2632,18 +2632,18 @@
           "$type": "boxShadow",
           "$value": [
             {
-              "x": "0",
-              "y": "1",
-              "blur": "2",
-              "spread": "0",
+              "x": "0px",
+              "y": "1px",
+              "blur": "2px",
+              "spread": "0px",
               "color": "rgba(0,0,0,0.06)",
               "type": "dropShadow"
             },
             {
-              "x": "0",
-              "y": "2",
-              "blur": "4",
-              "spread": "0",
+              "x": "0px",
+              "y": "2px",
+              "blur": "4px",
+              "spread": "0px",
               "color": "rgba(0,0,0,0.04)",
               "type": "dropShadow"
             }
@@ -2653,18 +2653,18 @@
           "$type": "boxShadow",
           "$value": [
             {
-              "x": "0",
-              "y": "2",
-              "blur": "4",
-              "spread": "0",
+              "x": "0px",
+              "y": "2px",
+              "blur": "4px",
+              "spread": "0px",
               "color": "rgba(0,0,0,0.08)",
               "type": "dropShadow"
             },
             {
-              "x": "0",
-              "y": "8",
-              "blur": "16",
-              "spread": "0",
+              "x": "0px",
+              "y": "8px",
+              "blur": "16px",
+              "spread": "0px",
               "color": "rgba(0,0,0,0.06)",
               "type": "dropShadow"
             }
@@ -2674,18 +2674,18 @@
           "$type": "boxShadow",
           "$value": [
             {
-              "x": "0",
-              "y": "4",
-              "blur": "8",
-              "spread": "0",
+              "x": "0px",
+              "y": "4px",
+              "blur": "8px",
+              "spread": "0px",
               "color": "rgba(0,0,0,0.10)",
               "type": "dropShadow"
             },
             {
-              "x": "0",
-              "y": "16",
-              "blur": "32",
-              "spread": "0",
+              "x": "0px",
+              "y": "16px",
+              "blur": "32px",
+              "spread": "0px",
               "color": "rgba(0,0,0,0.08)",
               "type": "dropShadow"
             }
@@ -6278,7 +6278,10 @@
           },
           "max-inline-size": {
             "$type": "dimension",
-            "$value": "none"
+            "$value": "none",
+            "$extensions": {
+              "nl.nldesignsystem.lint-ignore": "valid-token-value"
+            }
           },
           "body": {
             "padding-block-start": {
@@ -7435,9 +7438,9 @@
           "box-shadow": {
             "$type": "boxShadow",
             "$value": {
-              "x": "0",
-              "y": "0",
-              "blur": "0",
+              "x": "0px",
+              "y": "0px",
+              "blur": "0px",
               "spread": "{basis.form-control.hover.border-width}",
               "color": "{basis.form-control.hover.border-color}",
               "type": "innerShadow"
@@ -7464,9 +7467,9 @@
             "box-shadow": {
               "$type": "boxShadow",
               "$value": {
-                "x": "0",
-                "y": "0",
-                "blur": "0",
+                "x": "0px",
+                "y": "0px",
+                "blur": "0px",
                 "spread": "{basis.form-control.hover.border-width}",
                 "color": "{basis.color.negative.border-hover}",
                 "type": "innerShadow"
@@ -9805,7 +9808,10 @@
         "max-block-size": {
           "$type": "dimension",
           "$value": "80vh",
-          "$description": "[code-only]"
+          "$description": "[code-only]",
+          "$extensions": {
+            "nl.nldesignsystem.lint-ignore": "valid-token-value"
+          }
         },
         "max-inline-size": {
           "$type": "dimension",
@@ -11157,9 +11163,9 @@
           "box-shadow": {
             "$type": "boxShadow",
             "$value": {
-              "x": "0",
-              "y": "0",
-              "blur": "0",
+              "x": "0px",
+              "y": "0px",
+              "blur": "0px",
               "color": "{basis.form-control.hover.border-color}",
               "spread": "{basis.form-control.hover.border-width}",
               "type": "innerShadow"
@@ -11179,9 +11185,9 @@
             "box-shadow": {
               "$type": "boxShadow",
               "$value": {
-                "x": "0",
-                "y": "0",
-                "blur": "0",
+                "x": "0px",
+                "y": "0px",
+                "blur": "0px",
                 "color": "{basis.color.negative.border-hover}",
                 "spread": "{basis.form-control.hover.border-width}",
                 "type": "innerShadow"
@@ -13601,10 +13607,10 @@
             "box-shadow": {
               "$type": "boxShadow",
               "$value": {
-                "x": "0",
-                "y": "-{basis.border-width.lg}",
-                "blur": "0",
-                "spread": "0",
+                "x": "0px",
+                "y": "-0.25rem",
+                "blur": "0px",
+                "spread": "0px",
                 "color": "{ams.tabs.button.color}",
                 "type": "innerShadow"
               }
@@ -13625,10 +13631,10 @@
             "box-shadow": {
               "$type": "boxShadow",
               "$value": {
-                "x": "0",
-                "y": "-{basis.border-width.lg}",
-                "blur": "0",
-                "spread": "0",
+                "x": "0px",
+                "y": "-0.25rem",
+                "blur": "0px",
+                "spread": "0px",
                 "color": "{ams.tabs.button.color}",
                 "type": "innerShadow"
               }
@@ -13643,10 +13649,10 @@
           "box-shadow": {
             "$type": "boxShadow",
             "$value": {
-              "x": "0",
-              "y": "-{basis.border-width.sm}",
-              "blur": "0",
-              "spread": "0",
+              "x": "0px",
+              "y": "-0.0625rem",
+              "blur": "0px",
+              "spread": "0px",
               "color": "{basis.color.default.border-subtle}",
               "type": "innerShadow"
             }
@@ -13674,7 +13680,10 @@
         "width": {
           "$type": "dimension",
           "$value": "100%",
-          "$description": "[code-only]"
+          "$description": "[code-only]",
+          "$extensions": {
+            "nl.nldesignsystem.lint-ignore": "valid-token-value"
+          }
         },
         "tab": {
           "background-color": {
@@ -17072,26 +17081,26 @@
           "$type": "boxShadow",
           "$value": [
             {
-              "x": "0",
-              "y": "1",
-              "blur": "2",
-              "spread": "0",
+              "x": "0px",
+              "y": "1px",
+              "blur": "2px",
+              "spread": "0px",
               "color": "rgba(0,0,0,0.66)",
               "type": "dropShadow"
             },
             {
-              "x": "0",
-              "y": "2",
-              "blur": "4",
-              "spread": "0",
+              "x": "0px",
+              "y": "2px",
+              "blur": "4px",
+              "spread": "0px",
               "color": "rgba(0,0,0,0.64)",
               "type": "dropShadow"
             },
             {
-              "x": "0",
-              "y": "0",
-              "blur": "0",
-              "spread": "1",
+              "x": "0px",
+              "y": "0px",
+              "blur": "0px",
+              "spread": "1px",
               "color": "rgba(255,255,255,0.08)",
               "type": "dropShadow"
             }
@@ -17101,26 +17110,26 @@
           "$type": "boxShadow",
           "$value": [
             {
-              "x": "0",
-              "y": "2",
-              "blur": "4",
-              "spread": "0",
+              "x": "0px",
+              "y": "2px",
+              "blur": "4px",
+              "spread": "0px",
               "color": "rgba(0,0,0,0.68)",
               "type": "dropShadow"
             },
             {
-              "x": "0",
-              "y": "8",
-              "blur": "16",
-              "spread": "0",
+              "x": "0px",
+              "y": "8px",
+              "blur": "16px",
+              "spread": "0px",
               "color": "rgba(0,0,0,0.66)",
               "type": "dropShadow"
             },
             {
-              "x": "0",
-              "y": "0",
-              "blur": "0",
-              "spread": "1",
+              "x": "0px",
+              "y": "0px",
+              "blur": "0px",
+              "spread": "1px",
               "color": "rgba(255,255,255,0.08)",
               "type": "dropShadow"
             }
@@ -17130,26 +17139,26 @@
           "$type": "boxShadow",
           "$value": [
             {
-              "x": "0",
-              "y": "4",
-              "blur": "8",
-              "spread": "0",
+              "x": "0px",
+              "y": "4px",
+              "blur": "8px",
+              "spread": "0px",
               "color": "rgba(0,0,0,0.70)",
               "type": "dropShadow"
             },
             {
-              "x": "0",
-              "y": "16",
-              "blur": "32",
-              "spread": "0",
+              "x": "0px",
+              "y": "16px",
+              "blur": "32px",
+              "spread": "0px",
               "color": "rgba(0,0,0,0.68)",
               "type": "dropShadow"
             },
             {
-              "x": "0",
-              "y": "0",
-              "blur": "0",
-              "spread": "1",
+              "x": "0px",
+              "y": "0px",
+              "blur": "0px",
+              "spread": "1px",
               "color": "rgba(255,255,255,0.08)",
               "type": "dropShadow"
             }
