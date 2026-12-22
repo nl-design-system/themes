@@ -12,4 +12,4 @@ This groningen-thema complies with the municipalities' branding.
 Separate file with just the extension styling for Open Formulieren 4.0 for the new renderer.
 
 **gpp-woo.scss**
-Separate file with full styling that includes the Theme CSS and the Open Formulieren CSS extension, and extends it with the styling for GGP Woo Groningen.
+Separate file with full styling that includes the Theme CSS and extends it with the styling for GPP Woo Groningen.

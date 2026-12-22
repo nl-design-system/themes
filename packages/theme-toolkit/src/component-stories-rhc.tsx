@@ -5,6 +5,8 @@ import {
   Drawer,
   FormFieldCheckboxGroup,
   FormFieldCheckboxOption,
+  FormFieldRadio,
+  FormFieldRadioGroup,
   Heading,
   LanguageNavigationContent,
   LanguageNavigationItem,
@@ -28,6 +30,30 @@ export const RHC_COMPONENT_STORIES = [
     group: STORY_GROUPS['LOGO'],
     name: 'Rijkshuisstijl Logo',
     render: () => <Logo organisation="Rijkshuisstijl-community" />,
+    detectTokens: {
+      anyOf: [
+        'rhc.logo.caption.max-inline-size',
+        'rhc.logo.color',
+        'rhc.logo.column-gap',
+        'rhc.logo.font-family',
+        'rhc.logo.image.background-color',
+        'rhc.logo.image.block-size',
+        'rhc.logo.image.color',
+        'rhc.logo.image.inline-size',
+        'rhc.logo.margin-block-end',
+        'rhc.logo.margin-block-start',
+        'rhc.logo.margin-inline-end',
+        'rhc.logo.margin-inline-start',
+        'rhc.logo.rows',
+        'rhc.logo.subtitle.font-size',
+        'rhc.logo.subtitle.font-weight',
+        'rhc.logo.subtitle.line-height',
+        'rhc.logo.title.font-size',
+        'rhc.logo.title.font-weight',
+        'rhc.logo.title.line-height',
+        'rhc.logo.title.padding-block-start',
+      ],
+    },
   },
   {
     storyId: 'react-rhc-alert--default',
@@ -94,5 +120,24 @@ export const RHC_COMPONENT_STORIES = [
         </LanguageNavigationContent>
       </LanguageNavigationRoot>
     ),
+  },
+  {
+    storyId: 'react-rhc-radio-group--default',
+    component: 'rhc-radio-group',
+    group: STORY_GROUPS['RADIO_GROUP'],
+    name: 'Rijkshuisstijl Radio Group',
+    render: () => (
+      <FormFieldRadioGroup
+        label="Voor welk voertuig vraagt u een parkeervergunning aan?"
+        description="U kunt per aanvraag één voertuig kiezen."
+      >
+        <FormFieldRadio name="rhc-voertuig" value="auto" label="Personenauto" defaultChecked />
+        <FormFieldRadio name="rhc-voertuig" value="motor" label="Motor" />
+        <FormFieldRadio name="rhc-voertuig" value="bestelauto" label="Bestelauto" />
+      </FormFieldRadioGroup>
+    ),
+    detectTokens: {
+      anyOf: ['rhc.radio-group.padding-block-end', 'rhc.radio-group.padding-block-start', 'rhc.radio-group.row-gap'],
+    },
   },
 ];

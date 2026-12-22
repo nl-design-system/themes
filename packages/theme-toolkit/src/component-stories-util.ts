@@ -19,6 +19,7 @@ export const STORY_GROUPS: { [index: string]: string } = {
   CODE: 'Code',
   COLOR_SAMPLE: 'Color Sample',
   COMBOBOX: 'Combobox',
+  CONTACT_TIMELINE: 'Contact Timeline',
   CUSTOMIZABLE_TEXT_INPUT: 'Customizable Text Input',
   DATA_SUMMARY: 'Data Summary',
   DATE_INPUT: 'Date Input',
@@ -46,6 +47,7 @@ export const STORY_GROUPS: { [index: string]: string } = {
   MARK: 'Mark',
   MODAL_DIALOG: 'Modal Dialog',
   NOTE: 'Note',
+  ORDERED_LIST: 'Ordered List',
   PAGE_BODY: 'Page Body',
   PAGE_FOOTER: 'Page Footer',
   PAGE_HEADER: 'Page Header',
@@ -54,6 +56,7 @@ export const STORY_GROUPS: { [index: string]: string } = {
   PARAGRAPH: 'Paragraph',
   PASSWORD_INPUT: 'Password Input',
   RADIO_BUTTON: 'Radio Button',
+  RADIO_GROUP: 'Radio Group',
   RICH_TEXT_CONTENT: 'Rich Text Content',
   ROOT: 'Root',
   SELECT: 'Select',
@@ -64,6 +67,7 @@ export const STORY_GROUPS: { [index: string]: string } = {
   TASK_NAVIGATION: 'Task Navigation',
   TEXTAREA: 'Textarea',
   TEXTBOX: 'Textbox',
+  UNORDERED_LIST: 'Unordered List',
 };
 
 export interface ComponentStory {
