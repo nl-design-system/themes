@@ -1,5 +1,14 @@
 # @nl-design-system-unstable/voorbeeld-design-tokens
 
+## 17.1.0
+
+### Minor Changes
+
+- 51533b1: Community component 'Strong' (Emphasis) van gemeente Utrecht is toegevoegd aan de bibliotheek.
+  
+  - `utrecht.emphasis.strong.font-weight`
+  - `utrecht.emphasis.stressed.font-style`
+
 ## 17.0.0
 
 ### Major Changes
