@@ -6,10 +6,42 @@ These tokens have been obtained by adding gemeente Groningen tokens to the NL De
 
 This groningen-thema complies with the municipalities' branding.
 
-## Custom Files
+## Open Formulieren
 
-**openforms.scss**
-Separate file with just the extension styling for Open Formulieren 4.0 for the new renderer.
+Open Formulieren gebruikt een apart themabestand met de klasse `openforms-theme`. Daarin zitten ook de extra stijlen voor Open Formulieren 4.0 met de nieuwe renderer. Laad alleen dit bestand en vul `openforms-theme` in als klassenaam van het thema:
 
-**gpp-woo.scss**
-Separate file with full styling that includes the Theme CSS and extends it with the styling for GPP Woo Groningen.
+```html
+<link
+  rel="stylesheet"
+  href="https://unpkg.com/@nl-design-system-unstable/groningen-design-tokens/dist/open-forms/theme.css"
+/>
+```
+
+## GPP Woo
+
+GPP Woo gebruikt een apart themabestand met de klasse `gpp-woo-theme`. Daarin zitten ook de extra stijlen voor GPP Woo en het Roboto-lettertype. Laad alleen dit bestand en zet `gpp-woo-theme` op de `body`:
+
+```html
+<link
+  rel="stylesheet"
+  href="https://unpkg.com/@nl-design-system-unstable/groningen-design-tokens/dist/gpp-woo/theme.css"
+/>
+```
+
+### Content Security Policy
+
+Staat de Content Security Policy (CSP) van je omgeving geen externe stylesheets toe? Dan werkt de link naar `unpkg.com` hierboven niet. Zet `theme.css` in dat geval op je eigen domein en gebruik die URL.
+
+Het Roboto-lettertype komt van Google Fonts. Sta daarvoor dit domein toe in `font-src`:
+
+```text
+font-src 'self' https://fonts.gstatic.com;
+```
+
+## Roboto font
+
+Laad het Roboto-lettertype van Google Fonts met `dist/font.css`:
+
+```html
+<link rel="stylesheet" href="https://unpkg.com/@nl-design-system-unstable/groningen-design-tokens/dist/font.css" />
+```
