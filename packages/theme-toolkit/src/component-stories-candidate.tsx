@@ -14,6 +14,8 @@ import { NumberBadge } from '@nl-design-system-candidate/number-badge-react/css'
 import { OrderedList, OrderedListItem } from '@nl-design-system-candidate/ordered-list-react';
 import { Paragraph } from '@nl-design-system-candidate/paragraph-react/css';
 import { SkipLink } from '@nl-design-system-candidate/skip-link-react/css';
+import { TextArea } from '@nl-design-system-candidate/text-area-react/css';
+import { TextInput } from '@nl-design-system-candidate/text-input-react/css';
 import { UnorderedList, UnorderedListItem } from '@nl-design-system-candidate/unordered-list-react';
 
 export const CANDIDATE_COMPONENT_STORIES: ComponentStory[] = [
@@ -1361,6 +1363,30 @@ export const CANDIDATE_COMPONENT_STORIES: ComponentStory[] = [
         'nl.unordered-list.item.margin-block-start',
         'nl.unordered-list.item.padding-inline-start',
         'nl.unordered-list.marker.color',
+      ],
+    },
+  },
+  {
+    storyId: 'react-nl-text-area--default',
+    component: 'nl-text-area',
+    group: STORY_GROUPS['TEXT_AREA'],
+    name: 'Candidate Text Area: Default',
+    render: () => <TextArea id="description" name="description" />,
+    detectTokens: {
+      anyOf: [
+        // TODO: finalize when component PR is merged
+      ],
+    },
+  },
+  {
+    storyId: 'react-nl-text-input--default',
+    component: 'nl-text-input',
+    group: STORY_GROUPS['TEXT_INPUT'],
+    name: 'Candidate Text Input: Default',
+    render: () => <TextInput id="name" autoComplete="name" />,
+    detectTokens: {
+      anyOf: [
+        // TODO: finalize when component PR is merged
       ],
     },
   },

@@ -3,7 +3,7 @@ import { Textarea } from '@utrecht/component-library-react/dist/css-module';
 
 const meta = {
   id: 'utrecht-textarea',
-  title: 'Components/Textarea/Utrecht',
+  title: 'Components/Text Area/Utrecht',
   component: Textarea,
   args: { disabled: false, readOnly: false, required: false },
 } satisfies Meta<typeof Textarea>;
