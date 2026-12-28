@@ -1786,7 +1786,7 @@ export const UTRECHT_COMPONENT_STORIES: ComponentStory[] = [
   {
     storyId: 'react-utrecht-textbox--default',
     component: 'utrecht-textbox',
-    group: STORY_GROUPS['TEXTBOX'],
+    group: STORY_GROUPS['TEXT_INPUT'],
     name: 'Utrecht Textbox',
     render: () => <Textbox aria-label="Example textbox" defaultValue="The Quick Brown Fox Jumps Over The Lazy Dog" />,
     detectTokens: {
@@ -1813,7 +1813,7 @@ export const UTRECHT_COMPONENT_STORIES: ComponentStory[] = [
   {
     storyId: 'react-utrecht-textbox--placeholder',
     component: 'utrecht-textbox',
-    group: STORY_GROUPS['TEXTBOX'],
+    group: STORY_GROUPS['TEXT_INPUT'],
     name: 'Textbox with placeholder',
     render: () => (
       <Textbox
@@ -1828,7 +1828,7 @@ export const UTRECHT_COMPONENT_STORIES: ComponentStory[] = [
   {
     storyId: 'react-utrecht-textbox--disabled',
     component: 'utrecht-textbox',
-    group: STORY_GROUPS['TEXTBOX'],
+    group: STORY_GROUPS['TEXT_INPUT'],
     name: 'Utrecht Textbox: Disabled',
     state: true,
     render: () => (
@@ -1849,7 +1849,7 @@ export const UTRECHT_COMPONENT_STORIES: ComponentStory[] = [
   {
     storyId: 'react-utrecht-textbox--hover',
     component: 'utrecht-textbox',
-    group: STORY_GROUPS['TEXTBOX'],
+    group: STORY_GROUPS['TEXT_INPUT'],
     name: 'Utrecht Textbox: Hover',
     state: true,
     render: () => (
@@ -1871,7 +1871,7 @@ export const UTRECHT_COMPONENT_STORIES: ComponentStory[] = [
   {
     storyId: 'react-utrecht-textbox--focus',
     component: 'utrecht-textbox',
-    group: STORY_GROUPS['TEXTBOX'],
+    group: STORY_GROUPS['TEXT_INPUT'],
     name: 'Utrecht Textbox: Focus',
     state: true,
     render: () => (
@@ -1892,7 +1892,7 @@ export const UTRECHT_COMPONENT_STORIES: ComponentStory[] = [
   {
     storyId: 'react-utrecht-textbox--focus-visible',
     component: 'utrecht-textbox',
-    group: STORY_GROUPS['TEXTBOX'],
+    group: STORY_GROUPS['TEXT_INPUT'],
     name: 'Utrecht Textbox: Focus Visible',
     state: true,
     render: () => (
@@ -1914,7 +1914,7 @@ export const UTRECHT_COMPONENT_STORIES: ComponentStory[] = [
   {
     storyId: 'react-utrecht-textbox--invalid',
     component: 'utrecht-textbox',
-    group: STORY_GROUPS['TEXTBOX'],
+    group: STORY_GROUPS['TEXT_INPUT'],
     name: 'Utrecht Textbox: Invalid',
     state: true,
     render: () => (
@@ -1936,7 +1936,7 @@ export const UTRECHT_COMPONENT_STORIES: ComponentStory[] = [
   {
     storyId: 'react-utrecht-textbox--readonly',
     component: 'utrecht-textbox',
-    group: STORY_GROUPS['TEXTBOX'],
+    group: STORY_GROUPS['TEXT_INPUT'],
     name: 'Utrecht Textbox: Read Only',
     render: () => (
       <Textbox
@@ -1956,7 +1956,7 @@ export const UTRECHT_COMPONENT_STORIES: ComponentStory[] = [
   {
     storyId: 'react-utrecht-textbox--required',
     component: 'utrecht-textbox',
-    group: STORY_GROUPS['TEXTBOX'],
+    group: STORY_GROUPS['TEXT_INPUT'],
     name: 'Utrecht Textbox: Required',
     render: () => (
       <Textbox
@@ -1969,7 +1969,7 @@ export const UTRECHT_COMPONENT_STORIES: ComponentStory[] = [
   {
     storyId: 'react-utrecht-textarea--default',
     component: 'utrecht-textarea',
-    group: STORY_GROUPS['TEXTAREA'],
+    group: STORY_GROUPS['TEXT_AREA'],
     name: 'Utrecht Textarea',
     render: () => <Textarea aria-label="Example textarea" defaultValue="The Quick Brown Fox Jumps Over The Lazy Dog" />,
     detectTokens: {
@@ -1997,7 +1997,7 @@ export const UTRECHT_COMPONENT_STORIES: ComponentStory[] = [
   {
     storyId: 'react-utrecht-textarea--placeholder',
     component: 'utrecht-textarea',
-    group: STORY_GROUPS['TEXTAREA'],
+    group: STORY_GROUPS['TEXT_AREA'],
     name: 'Utrecht Textarea with placeholder',
     render: () => (
       <Textarea
@@ -2012,7 +2012,7 @@ export const UTRECHT_COMPONENT_STORIES: ComponentStory[] = [
   {
     storyId: 'react-utrecht-textarea--disabled',
     component: 'utrecht-textarea',
-    group: STORY_GROUPS['TEXTAREA'],
+    group: STORY_GROUPS['TEXT_AREA'],
     name: 'Utrecht Textarea: Disabled',
     state: true,
     render: () => (
@@ -2033,7 +2033,7 @@ export const UTRECHT_COMPONENT_STORIES: ComponentStory[] = [
   {
     storyId: 'react-utrecht-textarea--hover',
     component: 'utrecht-textarea',
-    group: STORY_GROUPS['TEXTAREA'],
+    group: STORY_GROUPS['TEXT_AREA'],
     name: 'Utrecht Textarea: Hover',
     state: true,
     render: () => (
@@ -2055,7 +2055,7 @@ export const UTRECHT_COMPONENT_STORIES: ComponentStory[] = [
   {
     storyId: 'react-utrecht-textarea--focus',
     component: 'utrecht-textarea',
-    group: STORY_GROUPS['TEXTAREA'],
+    group: STORY_GROUPS['TEXT_AREA'],
     name: 'Utrecht Textarea: Focus',
     state: true,
     render: () => (
@@ -2076,7 +2076,7 @@ export const UTRECHT_COMPONENT_STORIES: ComponentStory[] = [
   {
     storyId: 'react-utrecht-textarea--focus-visible',
     component: 'utrecht-textarea',
-    group: STORY_GROUPS['TEXTAREA'],
+    group: STORY_GROUPS['TEXT_AREA'],
     name: 'Utrecht Textarea: Focus Visible',
     state: true,
     render: () => (
@@ -2090,7 +2090,7 @@ export const UTRECHT_COMPONENT_STORIES: ComponentStory[] = [
   {
     storyId: 'react-utrecht-textarea--invalid',
     component: 'utrecht-textarea',
-    group: STORY_GROUPS['TEXTAREA'],
+    group: STORY_GROUPS['TEXT_AREA'],
     name: 'Utrecht Textarea: Invalid',
     state: true,
     render: () => (
@@ -2113,7 +2113,7 @@ export const UTRECHT_COMPONENT_STORIES: ComponentStory[] = [
   {
     storyId: 'react-utrecht-textarea--readonly',
     component: 'utrecht-textarea',
-    group: STORY_GROUPS['TEXTAREA'],
+    group: STORY_GROUPS['TEXT_AREA'],
     name: 'Utrecht Textarea: Read Only',
     render: () => (
       <Textarea
@@ -2133,7 +2133,7 @@ export const UTRECHT_COMPONENT_STORIES: ComponentStory[] = [
   {
     storyId: 'react-utrecht-textarea--required',
     component: 'utrecht-textarea',
-    group: STORY_GROUPS['TEXTAREA'],
+    group: STORY_GROUPS['TEXT_AREA'],
     name: 'Utrecht Textarea: Required',
     render: () => (
       <Textarea

@@ -65,8 +65,8 @@ export const STORY_GROUPS: { [index: string]: string } = {
   STEPS: 'Steps',
   TABS: 'Tabs',
   TASK_NAVIGATION: 'Task Navigation',
-  TEXTAREA: 'Textarea',
-  TEXTBOX: 'Textbox',
+  TEXT_AREA: 'Text Area',
+  TEXT_INPUT: 'Text Input',
   UNORDERED_LIST: 'Unordered List',
 };
 
