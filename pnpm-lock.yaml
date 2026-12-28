@@ -1005,6 +1005,12 @@ importers:
       '@nl-design-system-candidate/skip-link-react':
         specifier: 1.1.5
         version: 1.1.5(@babel/runtime@7.25.0)
+      '@nl-design-system-candidate/text-area-react':
+        specifier: 1.0.0
+        version: 1.0.0(@babel/runtime@7.25.0)
+      '@nl-design-system-candidate/text-input-react':
+        specifier: 1.0.0
+        version: 1.0.0(@babel/runtime@7.25.0)
       '@nl-design-system-candidate/unordered-list-react':
         specifier: 1.0.0
         version: 1.0.0(@babel/runtime@7.25.0)
@@ -1529,6 +1535,18 @@ importers:
         specifier: 1.0.0
         version: 1.0.0
       '@nl-design-system-candidate/ordered-list-react':
+        specifier: 1.0.0
+        version: 1.0.0(@babel/runtime@7.29.10)(react@19.3.0)
+      '@nl-design-system-candidate/text-area-docs':
+        specifier: 1.0.0
+        version: 1.0.0
+      '@nl-design-system-candidate/text-area-react':
+        specifier: 1.0.0
+        version: 1.0.0(@babel/runtime@7.29.10)(react@19.3.0)
+      '@nl-design-system-candidate/text-input-docs':
+        specifier: 1.0.0
+        version: 1.0.0
+      '@nl-design-system-candidate/text-input-react':
         specifier: 1.0.0
         version: 1.0.0(@babel/runtime@7.29.10)(react@19.3.0)
       '@nl-design-system-candidate/unordered-list-docs':
@@ -4545,6 +4563,30 @@ packages:
 
   '@nl-design-system-candidate/skip-link-tokens@1.0.4':
     resolution: {integrity: sha512-MD1+m55nRqkj2eATcBNOLE8N5jWfvjJg2ax+POX8zXm49wJcBGTS6B/kK4kzIPbMuivYnxVtNlmA+Cz/upFBZA==}
+
+  '@nl-design-system-candidate/text-area-css@1.0.0':
+    resolution: {integrity: sha512-gqlBJo/A4e43/AEqSvGCUf0Dd0G/QsUH5Pm5kpMAjUs6qH5K6vcq/dHj+0HSRvuwzMkssbhproYirHZhST0y1A==}
+
+  '@nl-design-system-candidate/text-area-docs@1.0.0':
+    resolution: {integrity: sha512-vo+Kitg9KHCJoUbH+vaPQK9YJApcdPU+J8HLpMk4ERRCYSUSjej1d9rJN6kiUnZGl1syS82ZH2vVbf3yKVhw4w==}
+
+  '@nl-design-system-candidate/text-area-react@1.0.0':
+    resolution: {integrity: sha512-YMt76sCVWXcz+4eUuP8QMISdM41FIV9CLL0p/b4mmfX7HeyePmQnQmNAf1b8H/Cd5gluCAkv4jrGcfExip3V+A==}
+    peerDependencies:
+      '@babel/runtime': ^7
+      react: ^18 || ^19
+
+  '@nl-design-system-candidate/text-input-css@1.0.0':
+    resolution: {integrity: sha512-rdJKDBZgh09QyeRlHrIegMW5ckMNhFk5l3/rPGHzS+pkiaCVsVGCXM4xhQBP4nXsWwc/01FaP8tmN2j8yGdUxA==}
+
+  '@nl-design-system-candidate/text-input-docs@1.0.0':
+    resolution: {integrity: sha512-rM4RYSNiFyoy/MNmF9fndJpH3e5TSPbQ1i0UQZNRJoAgUF2Ld5X6RSIUHgO4Dlkn18vBiI95jZgzHpNwFomCpA==}
+
+  '@nl-design-system-candidate/text-input-react@1.0.0':
+    resolution: {integrity: sha512-jtCEvQMho7MjEvBQdYALGqBrRna7O8+dIBPj9Yge1kkC/apbucsTmUkDiYjNhnX8Jls2ga9zjVaIb+r6krqUJA==}
+    peerDependencies:
+      '@babel/runtime': ^7
+      react: ^18 || ^19
 
   '@nl-design-system-candidate/unordered-list-css@1.0.0':
     resolution: {integrity: sha512-K8oZBZ6bbyx6vvJrv+/eSDJacD7L1gwOrrinBsyscK5sKQ+PDxIBnRAqzPl4nkbXKgRLhUFUfsAn5ur0QZnTCw==}
@@ -12879,6 +12921,40 @@ snapshots:
       react: 19.3.0
 
   '@nl-design-system-candidate/skip-link-tokens@1.0.4': {}
+
+  '@nl-design-system-candidate/text-area-css@1.0.0': {}
+
+  '@nl-design-system-candidate/text-area-docs@1.0.0': {}
+
+  '@nl-design-system-candidate/text-area-react@1.0.0(@babel/runtime@7.25.0)':
+    dependencies:
+      '@babel/runtime': 7.25.0
+      '@nl-design-system-candidate/text-area-css': 1.0.0
+      clsx: 2.1.1
+
+  '@nl-design-system-candidate/text-area-react@1.0.0(@babel/runtime@7.29.10)(react@19.3.0)':
+    dependencies:
+      '@babel/runtime': 7.29.10
+      '@nl-design-system-candidate/text-area-css': 1.0.0
+      clsx: 2.1.1
+      react: 19.3.0
+
+  '@nl-design-system-candidate/text-input-css@1.0.0': {}
+
+  '@nl-design-system-candidate/text-input-docs@1.0.0': {}
+
+  '@nl-design-system-candidate/text-input-react@1.0.0(@babel/runtime@7.25.0)':
+    dependencies:
+      '@babel/runtime': 7.25.0
+      '@nl-design-system-candidate/text-input-css': 1.0.0
+      clsx: 2.1.1
+
+  '@nl-design-system-candidate/text-input-react@1.0.0(@babel/runtime@7.29.10)(react@19.3.0)':
+    dependencies:
+      '@babel/runtime': 7.29.10
+      '@nl-design-system-candidate/text-input-css': 1.0.0
+      clsx: 2.1.1
+      react: 19.3.0
 
   '@nl-design-system-candidate/unordered-list-css@1.0.0': {}
 
