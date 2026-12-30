@@ -3,7 +3,7 @@ import type { Meta, StoryObj } from '@storybook/react-vite';
 import config from './config.json';
 
 const meta = {
-  title: 'Utrecht',
+  title: 'Organisaties/Utrecht',
   component: ComponentStories,
   parameters: { controls: { include: 'showAll' }, chromatic: { disableSnapshot: false } },
   args: { config, showAll: false },

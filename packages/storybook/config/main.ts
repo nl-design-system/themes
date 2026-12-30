@@ -2,10 +2,37 @@ import type { StorybookConfig } from '@storybook/react-vite';
 
 const config: StorybookConfig = {
   stories: [
-    '../../*-design-tokens/documentation/*.mdx',
-    '../../*-design-tokens/documentation/**/*.stories.{ts,tsx}',
-    '../../../proprietary/*/documentation/*.mdx',
-    '../../../proprietary/*/documentation/*.stories.ts',
+    // TODO: It's POC, and it's not the main reason of the POC, so I'm not gonna spend much more on it
+    {
+      directory: '../../../packages',
+      files: '*-design-tokens/documentation/*.mdx',
+      titlePrefix: 'Themes',
+    },
+    {
+      directory: '../../../packages',
+      files: '*-design-tokens/documentation/*.stories.{ts,tsx}',
+      titlePrefix: 'Themes',
+    },
+    {
+      directory: '../../../packages',
+      files: 'voorbeeld-design-tokens/documentation/*/**.{ts,tsx,md,mdx}',
+    },
+    {
+      directory: '../../../packages',
+      files: 'voorbeeld-design-tokens/documentation/**/*.docs.{md,mdx}',
+    },
+    {
+      directory: '../../../proprietary',
+      files: '*/documentation/*.mdx',
+      titlePrefix: 'Organisaties',
+    },
+    {
+      directory: '../../../proprietary',
+      files: '*/documentation/*.stories.ts',
+      titlePrefix: 'Organisaties',
+    },
+
+    '../src/**/*.mdx',
     '../src/**/*.stories.{ts,tsx}',
   ],
   framework: {
@@ -25,6 +52,7 @@ const config: StorybookConfig = {
     // Toolbar addons, in order
     'storybook/viewport',
     'storybook/highlight',
+    // TODO: Addon: Show and copy HTML
   ],
   staticDirs: ['../../voorbeeld-design-tokens/documentation/assets'],
   viteFinal: async (config) => {

@@ -1,0 +1,32 @@
+{
+  "name": "@demodam/fake-library",
+  "version": "1.0.0",
+  "description": "Fake Library for Demodam Templates",
+  "type": "module",
+  "main": "./dist/form-field-description.js",
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "scripts": {},
+  "devDependencies": {
+    "@babel/preset-env": "7.28.5",
+    "@babel/preset-react": "7.28.5",
+    "@babel/preset-typescript": "7.28.5",
+    "@babel/runtime": "7.28.4",
+    "@nl-design-system/rollup-config-react-component": "1.0.7",
+    "@types/react": "19.2.7",
+    "react": "19.2.3",
+    "rimraf": "6.1.4",
+    "rollup": "4.62.2",
+    "typescript": "5.9.3",
+    "vitest": "4.1.8",
+    "@storybook/react-vite": "10.6.7"
+  },
+  "peerDependencies": {},
+  "dependencies": {
+    "@amsterdam/design-system-react": "4.5.0",
+    "@amsterdam/design-system-react-icons": "2.3.0",
+    "clsx": "2.1.1"
+  }
+}
