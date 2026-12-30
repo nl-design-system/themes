@@ -23,6 +23,7 @@ export const STORY_GROUPS: { [index: string]: string } = {
   CUSTOMIZABLE_TEXT_INPUT: 'Customizable Text Input',
   DATA_SUMMARY: 'Data Summary',
   DATE_INPUT: 'Date Input',
+  DATE_PICKER: 'Date Picker',
   DESCRIPTION_LIST: 'Description List',
   DRAWER: 'Drawer',
   EMPHASIS: 'Emphasis',
