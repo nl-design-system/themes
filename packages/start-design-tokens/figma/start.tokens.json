@@ -14338,6 +14338,20 @@
             "$value": "{basis.form-control.placeholder.color}"
           }
         },
+        "active": {
+          "background-color": {
+            "$type": "color",
+            "$value": "{basis.form-control.active.background-color}"
+          },
+          "border-width": {
+            "$type": "dimension",
+            "$value": "{basis.form-control.active.border-width}"
+          },
+          "color": {
+            "$type": "color",
+            "$value": "{basis.form-control.active.color}"
+          }
+        },
         "disabled": {
           "background-color": {
             "$type": "color",
@@ -14361,13 +14375,27 @@
             "$type": "color",
             "$value": "{basis.form-control.focus.border-color}"
           },
-          "color": {
-            "$type": "color",
-            "$value": "{basis.form-control.focus.color}"
-          },
           "border-width": {
             "$type": "dimension",
             "$value": "{basis.form-control.focus.border-width}"
+          },
+          "color": {
+            "$type": "color",
+            "$value": "{basis.form-control.focus.color}"
+          }
+        },
+        "hover": {
+          "background-color": {
+            "$type": "color",
+            "$value": "{basis.form-control.hover.background-color}"
+          },
+          "border-width": {
+            "$type": "dimension",
+            "$value": "{basis.form-control.hover.border-width}"
+          },
+          "color": {
+            "$type": "color",
+            "$value": "{basis.form-control.hover.color}"
           }
         },
         "invalid": {
@@ -14379,13 +14407,13 @@
             "$type": "color",
             "$value": "{basis.form-control.invalid.border-color}"
           },
-          "color": {
-            "$type": "color",
-            "$value": "{basis.form-control.invalid.color}"
-          },
           "border-width": {
             "$type": "dimension",
             "$value": "{basis.form-control.invalid.border-width}"
+          },
+          "color": {
+            "$type": "color",
+            "$value": "{basis.form-control.invalid.color}"
           }
         },
         "read-only": {
@@ -14400,12 +14428,6 @@
           "color": {
             "$type": "color",
             "$value": "{basis.form-control.read-only.color}"
-          }
-        },
-        "hover": {
-          "border-width": {
-            "$type": "dimension",
-            "$value": "{basis.form-control.hover.border-width}"
           }
         }
       }
