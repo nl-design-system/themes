@@ -7,11 +7,11 @@
  */
 
 /* Pagina en centrering */
-.openforms-theme {
+.groningen-theme.openforms-theme {
   --utrecht-page-max-inline-size: 1170px;
 }
 
-.openforms-theme .utrecht-page {
+.groningen-theme.openforms-theme .utrecht-page {
   --utrecht-page-background-color: #fff;
 
   align-items: center;
@@ -24,83 +24,85 @@
   min-height: 100vh;
 }
 
-.openforms-theme .utrecht-page__content {
+.groningen-theme.openforms-theme .utrecht-page__content {
   margin-inline: auto;
   max-inline-size: var(--utrecht-page-max-inline-size);
   width: 90%;
 }
 
-.openforms-theme .utrecht-page-content__main {
+.groningen-theme.openforms-theme .utrecht-page-content__main {
   width: 100%;
 }
 
 /* Technisch adresveld */
-.openforms-theme input[name="data[adresgegevens]"] {
+.groningen-theme.openforms-theme input[name="data[adresgegevens]"] {
   display: none !important;
 }
 
-.openforms-theme .utrecht-form-field:has(input[name="data[adresgegevens]"]) > .utrecht-form-field__label {
+.groningen-theme.openforms-theme
+  .utrecht-form-field:has(input[name="data[adresgegevens]"])
+  > .utrecht-form-field__label {
   display: none !important;
 }
 
 /* Hoofdtitel */
-.openforms-theme .utrecht-heading-1 {
+.groningen-theme.openforms-theme .utrecht-heading-1 {
   font-weight: 700;
   margin-block-end: 0.67em;
 }
 
 /* Toegankelijkheidsknoppen verbergen */
-.openforms-theme .a11y-toolbar {
+.groningen-theme.openforms-theme .a11y-toolbar {
   display: none;
 }
 
 /* Gemeentelogo links uitlijnen */
-.openforms-theme
+.groningen-theme.openforms-theme
   .utrecht-page-header.utrecht-page-header--openforms-with-logo
   .utrecht-page-header__openforms-return-url {
   background-position: 0%;
 }
 
 /* Fieldsets */
-.openforms-theme .openforms-fieldset {
+.groningen-theme.openforms-theme .openforms-fieldset {
   border: none;
 }
 
-.openforms-theme .openforms-fieldset__legend {
+.groningen-theme.openforms-theme .openforms-fieldset__legend {
   margin-inline-start: 0;
   padding-inline: 0;
 }
 
 /* AdresNL: dubbele legend verbergen */
-.openforms-theme .openforms-addressnl > .openforms-fieldset__legend {
+.groningen-theme.openforms-theme .openforms-addressnl > .openforms-fieldset__legend {
   display: none !important;
 }
 
 /* Voortgangsindicator */
-.openforms-theme .openforms-progress-indicator-item__label:hover {
+.groningen-theme.openforms-theme .openforms-progress-indicator-item__label:hover {
   color: var(--groningen-color-interactive-cta);
 }
 
-.openforms-theme .openforms-progress-indicator-item__marker {
+.groningen-theme.openforms-theme .openforms-progress-indicator-item__marker {
   color: var(--groningen-color-accent);
 }
 
-.openforms-theme .openforms-progress-indicator-item__marker .utrecht-icon,
-.openforms-theme .openforms-progress-indicator-item__marker i {
+.groningen-theme.openforms-theme .openforms-progress-indicator-item__marker .utrecht-icon,
+.groningen-theme.openforms-theme .openforms-progress-indicator-item__marker i {
   color: inherit;
 }
 
 /* Subtitel */
 
 /* Rode lijn onder de staptitel */
-.openforms-theme .openforms-card__header--padded > .utrecht-heading-2.openforms-title {
+.groningen-theme.openforms-theme .openforms-card__header--padded > .utrecht-heading-2.openforms-title {
   border-bottom: 1px solid var(--groningen-color-accent);
   /* stylelint-disable-next-line property-disallowed-list */
   padding-bottom: 10px;
 }
 
 /* Modal */
-.openforms-theme .openforms-react-modal__title {
+.groningen-theme.openforms-theme .openforms-react-modal__title {
   font-weight: 700;
   /* stylelint-disable-next-line property-disallowed-list */
   margin-bottom: 24px;
@@ -109,40 +111,40 @@
 }
 
 /* Foutmeldingen */
-.openforms-theme .openforms-message,
-.openforms-theme .openforms-message--error {
+.groningen-theme.openforms-theme .openforms-message,
+.groningen-theme.openforms-theme .openforms-message--error {
   margin-block-start: 15px;
 }
 
 /* Invoervelden en knoppen */
-.openforms-theme .utrecht-textbox,
-.openforms-theme .utrecht-textarea,
-.openforms-theme .utrecht-select,
-.openforms-theme .utrecht-button {
+.groningen-theme.openforms-theme .utrecht-textbox,
+.groningen-theme.openforms-theme .utrecht-textarea,
+.groningen-theme.openforms-theme .utrecht-select,
+.groningen-theme.openforms-theme .utrecht-button {
   border-radius: 4px;
 }
 
 /* Checkbox- en radiovelden zonder grijze achtergrond */
-.openforms-theme .utrecht-form-field--checkbox,
-.openforms-theme .utrecht-form-field--radio,
-.openforms-theme .utrecht-form-label--checkbox,
-.openforms-theme .utrecht-form-label--radio {
+.groningen-theme.openforms-theme .utrecht-form-field--checkbox,
+.groningen-theme.openforms-theme .utrecht-form-field--radio,
+.groningen-theme.openforms-theme .utrecht-form-label--checkbox,
+.groningen-theme.openforms-theme .utrecht-form-label--radio {
   background-color: transparent;
 }
 
 /* Desktop: formulier en voortgangsindicator */
 @media only screen and (width >=768px) {
-  .openforms-theme .openforms-app {
+  .groningen-theme.openforms-theme .openforms-app {
     width: 100%;
   }
 
-  .openforms-theme .openforms-card {
+  .groningen-theme.openforms-theme .openforms-card {
     max-width: 80ch;
     /* stylelint-disable-next-line property-disallowed-list */
     padding: 0;
   }
 
-  .openforms-theme .openforms-progress-indicator {
+  .groningen-theme.openforms-theme .openforms-progress-indicator {
     border: none;
     /* stylelint-disable-next-line property-disallowed-list */
     padding: 0;
@@ -156,19 +158,19 @@
   color: var(--basis-color-default-bg-default);
 }
 
-.openforms-theme .utrecht-page-footer .utrecht-link-list {
+.groningen-theme.openforms-theme .utrecht-page-footer .utrecht-link-list {
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;
   gap: 24px;
 }
 
-.openforms-theme .utrecht-page-footer .utrecht-link,
-.openforms-theme .utrecht-page-footer .utrecht-link:any-link {
+.groningen-theme.openforms-theme .utrecht-page-footer .utrecht-link,
+.groningen-theme.openforms-theme .utrecht-page-footer .utrecht-link:any-link {
   color: var(--basis-color-default-bg-default);
 }
 
-.openforms-theme .utrecht-page-footer .utrecht-link:hover {
+.groningen-theme.openforms-theme .utrecht-page-footer .utrecht-link:hover {
   color: var(--basis-color-default-bg-default);
   text-decoration: underline;
 }
