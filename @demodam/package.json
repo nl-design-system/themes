@@ -1,32 +1,20 @@
 {
-  "name": "@demodam/fake-library",
+  "name": "@nl-design-system-unstable/demodam-article-page",
   "version": "1.0.0",
-  "description": "Fake Library for Demodam Templates",
-  "type": "module",
-  "main": "./dist/form-field-description.js",
-  "publishConfig": {
-    "access": "public",
-    "provenance": true
+  "author": "Community for NL Design System",
+  "description": "Fake package for Demodam Article Page",
+  "license": "EUPL-1.2",
+  "private": true,
+  "repository": {
+    "type": "git+ssh",
+    "url": "git@github.com:nl-design-system/themes.git",
+    "directory": "."
   },
+  "packageManager": "pnpm@12.28.0+sha512.1dbe73bc3b975a92803cb58b5e65e761ac22e60990e6bc5b5d89b73df616eec74aaee5f83290ddd628fec2988fe869fbfb88117f68a2c86c5d125bdab7321369",
+  "devDependencies": {},
   "scripts": {},
-  "devDependencies": {
-    "@babel/preset-env": "7.28.5",
-    "@babel/preset-react": "7.28.5",
-    "@babel/preset-typescript": "7.28.5",
-    "@babel/runtime": "7.28.4",
-    "@nl-design-system/rollup-config-react-component": "1.0.7",
-    "@types/react": "19.2.7",
-    "react": "19.2.3",
-    "rimraf": "6.1.4",
-    "rollup": "4.62.2",
-    "typescript": "5.9.3",
-    "vitest": "4.1.8",
-    "@storybook/react-vite": "10.6.7"
-  },
-  "peerDependencies": {},
   "dependencies": {
     "@amsterdam/design-system-react": "4.5.0",
-    "@amsterdam/design-system-react-icons": "2.3.0",
-    "clsx": "2.1.1"
+    "@amsterdam/design-system-react-icons": "2.3.0"
   }
 }
