@@ -101,8 +101,8 @@ const preview: Preview = {
 
         // Docs before stories
         // if (a.type !== b.type) {
-          // if (a.type === 'docs') return -1;
-          // if (b.type === 'docs') return 1;
+        // if (a.type === 'docs') return -1;
+        // if (b.type === 'docs') return 1;
         // }
 
         const priority = {
