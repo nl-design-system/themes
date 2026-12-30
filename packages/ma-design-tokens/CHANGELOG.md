@@ -1,5 +1,99 @@
 # @nl-design-system-community/ma-design-tokens
 
+## 11.1.0
+
+### Minor Changes
+
+- 51533b1: Community component 'Strong' (Emphasis) van gemeente Utrecht is toegevoegd aan de bibliotheek.
+  
+  - `utrecht.emphasis.strong.font-weight`
+  - `utrecht.emphasis.stressed.font-style`
+- efd1198: De volgende tokens zijn toegevoegd aan Text Area component:
+  
+  - `nl.text-area.background-color`
+  - `nl.text-area.border-color`
+  - `nl.text-area.border-radius`
+  - `nl.text-area.border-width`
+  - `nl.text-area.box-shadow`
+  - `nl.text-area.color`
+  - `nl.text-area.font-family`
+  - `nl.text-area.font-size`
+  - `nl.text-area.font-weight`
+  - `nl.text-area.line-height`
+  - `nl.text-area.max-inline-size`
+  - `nl.text-area.min-block-size`
+  - `nl.text-area.min-inline-size`
+  - `nl.text-area.padding-block-end`
+  - `nl.text-area.padding-block-start`
+  - `nl.text-area.padding-inline-end`
+  - `nl.text-area.padding-inline-start`
+  - `nl.text-area.placeholder.color`
+  - `nl.text-area.active.background-color`
+  - `nl.text-area.active.border-width`
+  - `nl.text-area.active.color`
+  - `nl.text-area.disabled.background-color`
+  - `nl.text-area.disabled.border-color`
+  - `nl.text-area.disabled.color`
+  - `nl.text-area.focus.background-color`
+  - `nl.text-area.focus.border-color`
+  - `nl.text-area.focus.border-width`
+  - `nl.text-area.focus.color`
+  - `nl.text-area.hover.background-color`
+  - `nl.text-area.hover.border-width`
+  - `nl.text-area.hover.color`
+  - `nl.text-area.invalid.background-color`
+  - `nl.text-area.invalid.border-color`
+  - `nl.text-area.invalid.border-width`
+  - `nl.text-area.invalid.color`
+  - `nl.text-area.read-only.background-color`
+  - `nl.text-area.read-only.border-color`
+  - `nl.text-area.read-only.color`
+- fd00dd4: De volgende tokens zijn toegevoegd aan Text Input component:
+  
+  - `nl.text-input.background-color`
+  - `nl.text-input.border-color`
+  - `nl.text-input.border-radius`
+  - `nl.text-input.border-width`
+  - `nl.text-input.box-shadow`
+  - `nl.text-input.color`
+  - `nl.text-input.font-family`
+  - `nl.text-input.font-size`
+  - `nl.text-input.font-weight`
+  - `nl.text-input.line-height`
+  - `nl.text-input.min-block-size`
+  - `nl.text-input.min-inline-size`
+  - `nl.text-input.padding-block-end`
+  - `nl.text-input.padding-block-start`
+  - `nl.text-input.padding-inline-end`
+  - `nl.text-input.padding-inline-start`
+  - `nl.text-input.autocomplete-button.inline-size`
+  - `nl.text-input.value.xs.inline-size`
+  - `nl.text-input.value.sm.inline-size`
+  - `nl.text-input.value.md.inline-size`
+  - `nl.text-input.value.lg.inline-size`
+  - `nl.text-input.value.xl.inline-size`
+  - `nl.text-input.placeholder.color`
+  - `nl.text-input.active.background-color`
+  - `nl.text-input.active.border-width`
+  - `nl.text-input.active.color`
+  - `nl.text-input.disabled.background-color`
+  - `nl.text-input.disabled.border-color`
+  - `nl.text-input.disabled.color`
+  - `nl.text-input.focus.background-color`
+  - `nl.text-input.focus.border-color`
+  - `nl.text-input.focus.border-width`
+  - `nl.text-input.focus.color`
+  - `nl.text-input.hover.background-color`
+  - `nl.text-input.hover.border-width`
+  - `nl.text-input.hover.color`
+  - `nl.text-input.invalid.background-color`
+  - `nl.text-input.invalid.border-color`
+  - `nl.text-input.invalid.border-width`
+  - `nl.text-input.invalid.color`
+  - `nl.text-input.read-only.background-color`
+  - `nl.text-input.read-only.border-color`
+  - `nl.text-input.read-only.color`
+
 ## 11.0.0
 
 ### Major Changes
