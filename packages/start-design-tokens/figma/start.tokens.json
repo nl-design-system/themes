@@ -10083,7 +10083,607 @@
       }
     }
   },
-  "components/note": {
+  "components/note/nl": {
+    "nl": {
+      "note": {
+        "background-color": {
+          "$type": "color",
+          "$value": "{basis.color.info.bg-default}"
+        },
+        "border-color": {
+          "$type": "color",
+          "$value": "{basis.color.transparent}"
+        },
+        "border-radius": {
+          "$type": "dimension",
+          "$value": "{basis.border-radius.none}"
+        },
+        "border-width": {
+          "$type": "dimension",
+          "$value": "{basis.border-width.md}"
+        },
+        "border-inline-start-width": {
+          "$type": "dimension",
+          "$value": "{nl.note.border-width}"
+        },
+        "color": {
+          "$type": "color",
+          "$value": "{basis.color.info.color-document}"
+        },
+        "margin-block-end": {
+          "$type": "dimension",
+          "$value": "{basis.space.block.3xl}",
+          "$description": "[code-only]"
+        },
+        "margin-block-start": {
+          "$type": "dimension",
+          "$value": "{basis.space.block.3xl}",
+          "$description": "[code-only]"
+        },
+        "padding-block-end": {
+          "$type": "dimension",
+          "$value": "{basis.space.block.3xl}"
+        },
+        "padding-block-start": {
+          "$type": "dimension",
+          "$value": "{basis.space.block.xl}"
+        },
+        "padding-inline-end": {
+          "$type": "dimension",
+          "$value": "{basis.space.inline.xl}"
+        },
+        "padding-inline-start": {
+          "$type": "dimension",
+          "$value": "{basis.space.inline.md}"
+        },
+        "body": {
+          "padding-block-end": {
+            "$type": "dimension",
+            "$value": "{basis.space.none}"
+          },
+          "padding-block-start": {
+            "$type": "dimension",
+            "$value": "{basis.space.none}"
+          }
+        },
+        "content": {
+          "row-gap": {
+            "$type": "dimension",
+            "$value": "{basis.space.row.xl}"
+          }
+        },
+        "header": {
+          "padding-block-end": {
+            "$type": "dimension",
+            "$value": "{basis.space.none}"
+          },
+          "padding-block-start": {
+            "$type": "dimension",
+            "$value": "{basis.space.none}"
+          }
+        },
+        "heading": {
+          "font-size": {
+            "$type": "fontSizes",
+            "$value": "{basis.text.font-size.xl}"
+          },
+          "font-weight": {
+            "$type": "fontWeights",
+            "$value": "{basis.heading.font-weight}"
+          },
+          "line-height": {
+            "$type": "lineHeights",
+            "$value": "{basis.text.line-height.xl}"
+          }
+        },
+        "icon": {
+          "background-color": {
+            "$type": "color",
+            "$value": "{basis.color.transparent}"
+          },
+          "border-inline-end-color": {
+            "$type": "color",
+            "$value": "{basis.color.transparent}"
+          },
+          "border-inline-end-width": {
+            "$type": "dimension",
+            "$value": "{basis.border-width.none}"
+          },
+          "color": {
+            "$type": "color",
+            "$value": "{basis.color.info.color-default}"
+          },
+          "padding-inline-end": {
+            "$type": "dimension",
+            "$value": "{basis.space.none}"
+          },
+          "padding-inline-start": {
+            "$type": "dimension",
+            "$value": "{basis.space.inline.xl}"
+          },
+          "size": {
+            "$type": "dimension",
+            "$value": "{basis.size.icon.xl}"
+          }
+        },
+        "message": {
+          "row-gap": {
+            "$type": "dimension",
+            "$value": "{basis.space.row.md}"
+          }
+        },
+        "accent-1": {
+          "background-color": {
+            "$type": "color",
+            "$value": "{basis.color.accent-1.bg-default}"
+          },
+          "border-color": {
+            "$type": "color",
+            "$value": "{basis.color.transparent}"
+          },
+          "color": {
+            "$type": "color",
+            "$value": "{basis.color.accent-1.color-document}"
+          },
+          "icon": {
+            "background-color": {
+              "$type": "color",
+              "$value": "{basis.color.transparent}"
+            },
+            "border-inline-end-color": {
+              "$type": "color",
+              "$value": "{basis.color.transparent}"
+            },
+            "color": {
+              "$type": "color",
+              "$value": "{basis.color.accent-1.color-default}"
+            }
+          }
+        },
+        "accent-2": {
+          "background-color": {
+            "$type": "color",
+            "$value": "{basis.color.accent-2.bg-default}"
+          },
+          "border-color": {
+            "$type": "color",
+            "$value": "{basis.color.transparent}"
+          },
+          "color": {
+            "$type": "color",
+            "$value": "{basis.color.accent-2.color-document}"
+          },
+          "icon": {
+            "background-color": {
+              "$type": "color",
+              "$value": "{basis.color.transparent}"
+            },
+            "border-inline-end-color": {
+              "$type": "color",
+              "$value": "{basis.color.transparent}"
+            },
+            "color": {
+              "$type": "color",
+              "$value": "{basis.color.accent-2.color-default}"
+            }
+          }
+        },
+        "accent-3": {
+          "background-color": {
+            "$type": "color",
+            "$value": "{basis.color.accent-3.bg-default}"
+          },
+          "border-color": {
+            "$type": "color",
+            "$value": "{basis.color.transparent}"
+          },
+          "color": {
+            "$type": "color",
+            "$value": "{basis.color.accent-3.color-document}"
+          },
+          "icon": {
+            "background-color": {
+              "$type": "color",
+              "$value": "{basis.color.transparent}"
+            },
+            "border-inline-end-color": {
+              "$type": "color",
+              "$value": "{basis.color.transparent}"
+            },
+            "color": {
+              "$type": "color",
+              "$value": "{basis.color.accent-3.color-default}"
+            }
+          }
+        },
+        "error": {
+          "background-color": {
+            "$type": "color",
+            "$value": "{basis.color.negative.bg-default}"
+          },
+          "border-color": {
+            "$type": "color",
+            "$value": "{basis.color.transparent}"
+          },
+          "color": {
+            "$type": "color",
+            "$value": "{basis.color.negative.color-document}"
+          },
+          "icon": {
+            "background-color": {
+              "$type": "color",
+              "$value": "{basis.color.transparent}"
+            },
+            "border-inline-end-color": {
+              "$type": "color",
+              "$value": "{basis.color.transparent}"
+            },
+            "color": {
+              "$type": "color",
+              "$value": "{basis.color.negative.color-default}"
+            }
+          }
+        },
+        "success": {
+          "background-color": {
+            "$type": "color",
+            "$value": "{basis.color.positive.bg-default}"
+          },
+          "border-color": {
+            "$type": "color",
+            "$value": "{basis.color.transparent}"
+          },
+          "color": {
+            "$type": "color",
+            "$value": "{basis.color.positive.color-document}"
+          },
+          "icon": {
+            "background-color": {
+              "$type": "color",
+              "$value": "{basis.color.transparent}"
+            },
+            "border-inline-end-color": {
+              "$type": "color",
+              "$value": "{basis.color.transparent}"
+            },
+            "color": {
+              "$type": "color",
+              "$value": "{basis.color.positive.color-default}"
+            }
+          }
+        },
+        "warning": {
+          "background-color": {
+            "$type": "color",
+            "$value": "{basis.color.warning.bg-default}"
+          },
+          "border-color": {
+            "$type": "color",
+            "$value": "{basis.color.transparent}"
+          },
+          "color": {
+            "$type": "color",
+            "$value": "{basis.color.warning.color-document}"
+          },
+          "icon": {
+            "background-color": {
+              "$type": "color",
+              "$value": "{basis.color.transparent}"
+            },
+            "border-inline-end-color": {
+              "$type": "color",
+              "$value": "{basis.color.transparent}"
+            },
+            "color": {
+              "$type": "color",
+              "$value": "{basis.color.warning.color-default}"
+            }
+          }
+        }
+      }
+    }
+  },
+  "components/note/nl_amsterdam": {
+    "nl": {
+      "note": {
+        "background-color": {
+          "$type": "color",
+          "$value": "{basis.color.default.bg-document}"
+        },
+        "border-color": {
+          "$type": "color",
+          "$value": "{nl.note.icon.background-color}"
+        },
+        "border-radius": {
+          "$type": "dimension",
+          "$value": "{basis.border-radius.none}"
+        },
+        "border-width": {
+          "$type": "dimension",
+          "$value": "{basis.border-width.md}"
+        },
+        "border-inline-start-width": {
+          "$type": "dimension",
+          "$value": "{nl.note.border-width}"
+        },
+        "color": {
+          "$type": "color",
+          "$value": "{basis.color.info.color-document}"
+        },
+        "margin-block-end": {
+          "$type": "dimension",
+          "$value": "{basis.space.block.3xl}",
+          "$description": "[code-only]"
+        },
+        "margin-block-start": {
+          "$type": "dimension",
+          "$value": "{basis.space.block.3xl}",
+          "$description": "[code-only]"
+        },
+        "padding-block-end": {
+          "$type": "dimension",
+          "$value": "{basis.space.block.3xl}"
+        },
+        "padding-block-start": {
+          "$type": "dimension",
+          "$value": "{basis.space.block.xl}"
+        },
+        "padding-inline-end": {
+          "$type": "dimension",
+          "$value": "{basis.space.inline.xl}"
+        },
+        "padding-inline-start": {
+          "$type": "dimension",
+          "$value": "{basis.space.inline.xl}"
+        },
+        "body": {
+          "padding-block-end": {
+            "$type": "dimension",
+            "$value": "{basis.space.none}"
+          },
+          "padding-block-start": {
+            "$type": "dimension",
+            "$value": "{basis.space.none}"
+          }
+        },
+        "content": {
+          "row-gap": {
+            "$type": "dimension",
+            "$value": "{basis.space.row.xl}"
+          }
+        },
+        "header": {
+          "padding-block-end": {
+            "$type": "dimension",
+            "$value": "{basis.space.none}"
+          },
+          "padding-block-start": {
+            "$type": "dimension",
+            "$value": "{basis.space.none}"
+          }
+        },
+        "heading": {
+          "font-size": {
+            "$type": "fontSizes",
+            "$value": "{basis.text.font-size.xl}"
+          },
+          "font-weight": {
+            "$type": "fontWeights",
+            "$value": "{basis.heading.font-weight}"
+          },
+          "line-height": {
+            "$type": "lineHeights",
+            "$value": "{basis.text.line-height.xl}"
+          }
+        },
+        "icon": {
+          "background-color": {
+            "$type": "color",
+            "$value": "{basis.color.info-inverse.bg-default}"
+          },
+          "border-inline-end-color": {
+            "$type": "color",
+            "$value": "{nl.note.border-color}"
+          },
+          "border-inline-end-width": {
+            "$type": "dimension",
+            "$value": "{nl.note.border-width}"
+          },
+          "color": {
+            "$type": "color",
+            "$value": "{basis.color.info-inverse.color-default}"
+          },
+          "padding-inline-end": {
+            "$type": "dimension",
+            "$value": "{basis.space.inline.md}"
+          },
+          "padding-inline-start": {
+            "$type": "dimension",
+            "$value": "{basis.space.inline.md}"
+          },
+          "size": {
+            "$type": "dimension",
+            "$value": "{basis.size.icon.xl}"
+          }
+        },
+        "message": {
+          "row-gap": {
+            "$type": "dimension",
+            "$value": "{basis.space.row.md}"
+          }
+        },
+        "accent-1": {
+          "background-color": {
+            "$type": "color",
+            "$value": "{basis.color.default.bg-document}"
+          },
+          "border-color": {
+            "$type": "color",
+            "$value": "{nl.note.accent-1.icon.background-color}"
+          },
+          "color": {
+            "$type": "color",
+            "$value": "{basis.color.accent-1.color-document}"
+          },
+          "icon": {
+            "background-color": {
+              "$type": "color",
+              "$value": "{basis.color.accent-1-inverse.bg-default}"
+            },
+            "border-inline-end-color": {
+              "$type": "color",
+              "$value": "{nl.note.accent-1.border-color}"
+            },
+            "color": {
+              "$type": "color",
+              "$value": "{basis.color.accent-1-inverse.color-default}"
+            }
+          }
+        },
+        "accent-2": {
+          "background-color": {
+            "$type": "color",
+            "$value": "{basis.color.default.bg-document}"
+          },
+          "border-color": {
+            "$type": "color",
+            "$value": "{nl.note.accent-2.icon.background-color}"
+          },
+          "color": {
+            "$type": "color",
+            "$value": "{basis.color.accent-2.color-document}"
+          },
+          "icon": {
+            "background-color": {
+              "$type": "color",
+              "$value": "{basis.color.accent-2-inverse.bg-default}"
+            },
+            "border-inline-end-color": {
+              "$type": "color",
+              "$value": "{nl.note.accent-2.border-color}"
+            },
+            "color": {
+              "$type": "color",
+              "$value": "{basis.color.accent-2-inverse.color-default}"
+            }
+          }
+        },
+        "accent-3": {
+          "background-color": {
+            "$type": "color",
+            "$value": "{basis.color.default.bg-document}"
+          },
+          "border-color": {
+            "$type": "color",
+            "$value": "{nl.note.accent-3.icon.background-color}"
+          },
+          "color": {
+            "$type": "color",
+            "$value": "{basis.color.accent-3.color-document}"
+          },
+          "icon": {
+            "background-color": {
+              "$type": "color",
+              "$value": "{basis.color.accent-3-inverse.bg-default}"
+            },
+            "border-inline-end-color": {
+              "$type": "color",
+              "$value": "{nl.note.accent-3.border-color}"
+            },
+            "color": {
+              "$type": "color",
+              "$value": "{basis.color.accent-3-inverse.color-default}"
+            }
+          }
+        },
+        "error": {
+          "background-color": {
+            "$type": "color",
+            "$value": "{basis.color.default.bg-document}"
+          },
+          "border-color": {
+            "$type": "color",
+            "$value": "{nl.note.error.icon.background-color}"
+          },
+          "color": {
+            "$type": "color",
+            "$value": "{basis.color.negative.color-document}"
+          },
+          "icon": {
+            "background-color": {
+              "$type": "color",
+              "$value": "{basis.color.negative-inverse.bg-default}"
+            },
+            "border-inline-end-color": {
+              "$type": "color",
+              "$value": "{nl.note.error.border-color}"
+            },
+            "color": {
+              "$type": "color",
+              "$value": "{basis.color.negative-inverse.color-default}"
+            }
+          }
+        },
+        "success": {
+          "background-color": {
+            "$type": "color",
+            "$value": "{basis.color.default.bg-document}"
+          },
+          "border-color": {
+            "$type": "color",
+            "$value": "{nl.note.success.icon.background-color}"
+          },
+          "color": {
+            "$type": "color",
+            "$value": "{basis.color.positive.color-document}"
+          },
+          "icon": {
+            "background-color": {
+              "$type": "color",
+              "$value": "{basis.color.positive-inverse.bg-default}"
+            },
+            "border-inline-end-color": {
+              "$type": "color",
+              "$value": "{nl.note.success.border-color}"
+            },
+            "color": {
+              "$type": "color",
+              "$value": "{basis.color.positive-inverse.color-default}"
+            }
+          }
+        },
+        "warning": {
+          "background-color": {
+            "$type": "color",
+            "$value": "{basis.color.default.bg-document}"
+          },
+          "border-color": {
+            "$type": "color",
+            "$value": "{nl.note.warning.icon.background-color}"
+          },
+          "color": {
+            "$type": "color",
+            "$value": "{basis.color.warning.color-document}"
+          },
+          "icon": {
+            "background-color": {
+              "$type": "color",
+              "$value": "{basis.color.warning-inverse.bg-default}"
+            },
+            "border-inline-end-color": {
+              "$type": "color",
+              "$value": "{nl.note.warning.border-color}"
+            },
+            "color": {
+              "$type": "color",
+              "$value": "{basis.color.warning-inverse.color-default}"
+            }
+          }
+        }
+      }
+    }
+  },
+  "components/note/utrecht": {
     "utrecht": {
       "note": {
         "background-color": {
@@ -17806,7 +18406,9 @@
       "components/modal-dialog",
       "components/navigation-bar",
       "components/navigation-list",
-      "components/note",
+      "components/note/nl",
+      "components/note/nl_amsterdam",
+      "components/note/utrecht",
       "components/number-badge/nl",
       "components/number-badge/utrecht",
       "components/ordered-list/nl",
