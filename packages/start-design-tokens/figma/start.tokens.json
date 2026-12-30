@@ -13669,6 +13669,20 @@
             "$value": "{basis.form-control.placeholder.color}"
           }
         },
+        "active": {
+          "background-color": {
+            "$type": "color",
+            "$value": "{basis.form-control.active.background-color}"
+          },
+          "border-width": {
+            "$type": "dimension",
+            "$value": "{basis.form-control.active.border-width}"
+          },
+          "color": {
+            "$type": "color",
+            "$value": "{basis.form-control.active.color}"
+          }
+        },
         "disabled": {
           "background-color": {
             "$type": "color",
@@ -13702,9 +13716,17 @@
           }
         },
         "hover": {
+          "background-color": {
+            "$type": "color",
+            "$value": "{basis.form-control.hover.background-color}"
+          },
           "border-width": {
             "$type": "dimension",
             "$value": "{basis.form-control.hover.border-width}"
+          },
+          "color": {
+            "$type": "color",
+            "$value": "{basis.form-control.hover.color}"
           }
         },
         "invalid": {
