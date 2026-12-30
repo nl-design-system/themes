@@ -1,0 +1,124 @@
+# Article Page
+
+Presenteert een enkel nieuwsbericht of vergelijkbaar artikel in een duidelijke leesvolgorde, van de kop en de inleiding tot de gerelateerde tekst die erop volgt.
+
+Deze pagina wordt gebruikt voor één enkel artikel met een specifieke datum: een nieuwsbericht, een persbericht of een blogpost.
+
+## Paginastructuur
+
+De pagina bestaat uit de volgorde onderdelen, in volgorde van boven naar beneden:
+
+- Page Header
+- Breadcrumb
+- Article / Content Header
+  - Heading 1
+  - Metadata (publicatiedatum)
+  - Lead Paragraph
+- Hero Image
+- Article Body
+- Spotlight / Note (newsletter)
+- Section Heading
+- News Card (3x)
+- Page Footer
+
+**Toelichting vanuit Storybook**
+
+- The [Breadcrumb](https://designsystem.amsterdam/?path=/docs/components-navigation-breadcrumb--docs) has its own [Grid](https://designsystem.amsterdam/?path=/docs/components-layout-grid--docs) to separate its nav element from the main wrapping the article content.
+- The Content Header contains the title, a [Metadata](https://designsystem.amsterdam/?path=/docs/components-text-metadata--docs) with the publication date, and the lead paragraph.
+- A full-width hero [Image](https://designsystem.amsterdam/?path=/docs/components-media-image--docs) separates the Content Header from the body. It uses a 16:5 aspect ratio.
+- The body ends with a [Link List](https://designsystem.amsterdam/?path=/docs/components-navigation-link-list--docs) of related articles.
+- A [Spotlight](https://designsystem.amsterdam/?path=/docs/components-containers-spotlight--docs) holds a newsletter call-to-action.
+- The page closes with a Grid of [Cards](https://designsystem.amsterdam/?path=/docs/components-navigation-card--docs) referring to other recent news.
+
+Bron: [Structure](https://designsystem.amsterdam/iframe.html?id=pages-public-article-page--docs&viewMode=docs#structure)
+
+## Gebruikersdoelen
+
+- Meer te weten komen over een actuele gebeurtenis of ontwikkeling.
+- Aanvullende informatie vinden over het onderwerp.
+- Achterhalen welke mogelijkheden er zijn om naar aanleiding van het nieuws actie te ondernemen.
+
+## Functionaliteiten
+
+Beschrijf welke functionaliteit en informatie de template biedt om deze doelen te ondersteunen
+
+- Bevat een header
+  - om direct te zien op welke website ik ben; die van gemeente Amsterdam.
+  - om te wisselen van de taal van de website.
+  - om naar Mijn Amsterdam te gaan.
+  - om te zoeken op de website.
+  - om alle onderwerpen op de website te bekijken.
+- Bevat een breadcrumb om naar Home en Nieuws te kunnen gaan; zo weet ik waar ik ben in relatie tot andere pagina’s op de website, en als dit toch niet het Nieuwsartikel is waar ik wat aan heb, kan ik verder zoeken.
+- Bevat een titel om te weten waar het artikel overgaat; nu weet ik of dit artikel is waar ik specifiek naar op zoek ben.
+- Bevat metadata met onder andere de publicatie datum om de context te weten waarin de artikel bestaat; misschien heel lang geleden, misschien recentelijk.
+  - Op de live site zie je hier ook de categorie staan, om meer context te krijgen over waar het nieuwsbericht relevant voor is.
+- Bevat een lead paragraaf waarmee ik kan lezen wat ik met dit artikel kan; zo weet ik of ik wil doorlezen.
+- Bevat een hero afbeelding, deze is decoratief of informatief, dit geeft mij mogelijk meer context over het artikel.
+- Bevat de body van het artikel; hier kan ik het daadwerkelijke artikel lezen.
+- Bevat een lijst van gerelateerde artikels; hier kan ik meer lezen over dit onderwerp, of verder zoeken naar waar ik naar op zoek ben.
+- Bevat een spotlight om me in te schrijven voor de nieuwsbrief; misschien wil ik wel beter op de hoogte blijven van het nieuws van de gemeente Amsterdam.
+- Bevat een grid van cards met recent nieuws, dit zijn nieuwsartikelen die relevant zijn aan het heden, misschien zit hier iets tussen dat interessant of belangrijk voor mij is.
+- Bevat een footer
+  - om contact op te nemen via mail, telefoon of in persoon met de gemeente Amsterdam
+  - om de social media te volgen van de gemeente Amsterdam.
+  - om voorgaande nieuwsbrieven te lezen.
+  - om de Amsterdam App te installeren.
+  - om meer uit te vinden over wat er te doen is in de stad.
+  - om vacatures bij gemeente Amsterdam te vinden.
+
+## Varianten
+
+Beschrijf eventuele varianten en in welke gebruikssituatie je deze toepast.
+
+- De volgende onderdelen zijn optioneel, waardoor je varianten krijgt:
+  - de hero afbeelding is mogelijk niet relevant en kan weggelaten worden, je hebt niet altijd een goede afbeelding die iets toevoegt of de juiste decoratieve indruk geeft.
+  - als er geen gerelateerde artikelen zijn, kan die lijst weggelaten worden.
+
+## Gebruikersreizen
+
+- **Op de hoogte blijven van nieuws:** homepagina → nieuwsoverzicht bekijken → nieuwsbericht selecteren → nieuwsbericht lezen.
+- **Gericht informatie zoeken:** anywhere → zoeken naar een onderwerp → relevant nieuwsbericht vinden → nieuwsbericht lezen.
+- **Verdiepen in een onderwerp:** nieuwsbericht → nieuwsbericht lezen → gerelateerde informatie raadplegen.
+- **Actie ondernemen naar aanleiding van nieuws:** nieuwsbericht → nieuwsbericht lezen → vervolgmogelijkheden bekijken → actie ondernemen.
+
+## Gemaakte keuzes
+
+**Hero afbeelding**
+Op de live website wordt dezelfde afbeelding gebruikt als bij het betreffende nieuwsbericht op het nieuwsoverzicht.
+
+**Newsletter en Meer nieuws**
+
+- De 'Newsletter' en 'Meer nieuws' worden onderaan de pagina getoond, maar zijn niet op iedere nieuwsberichtpagina aanwezig.
+- Bij 'Meer' nieuws worden de 3 meest recente nieuwsberichten als Cards getoond.
+- In de documentatie staat dat de Spotlight voor de nieuwsbrief en de gerelateerde artikelen worden gerenderd met as="aside" en een toegankelijke naam krijgen via aria-labelledby, die verwijst naar hun eigen kop. Hierdoor worden beide door een screenreader herkend als aanvullende landmarks (complementary landmarks), waar gebruikers direct naartoe kunnen navigeren of die ze kunnen overslaan.
+
+**Lees ook**
+Aan het einde van het artikel kan een ‘Lees ook’ sectie worden getoond met links naar gerelateerde nieuwsberichten.
+
+## Onderzoek
+
+Uitgevoerd gebruikersonderzoek of andere onderzoeken.
+
+## Gebruikte componenten
+
+Een overzicht van alle gebruikte componenten in de template, en welke implementatie hiervan. Dit is uitgebreider dan paginastructuur, omdat hier ook word gekeken naar componenten binnen componenten.
+
+## Responsiveness
+
+Bij elke template moet worden genoemd: resolutie, hard-coded breakpoints waar iets mee in de code gebeurt. Bij onze fluid is dat 320, 1280.
+Media queries moeten relevant zijn en gelist worden in documentatie van template zodat ze kunnen worden meegenomen in de audit.
+
+## Content
+
+Een JSON van alle translations in het bestand.
+
+- Alle informatie uit de template moet getoond worden adhv de JSON structuur. Niet zozeer dat de hero op een andere plek terecht moet kunnen, maar dat je elk component kan invullen met alle mogelijke opties die nodig zijn. Zodat het mogelijk is om meerdere varianten van de pagina te maken. Dit is handig voor de tests, voor de varianten, previews, etc.
+- Dit geldt voor de unieke inhoud maar ook de herhalende blokken, meta, pagetitle, etc.
+- De pagina moet vertaald kunnen worden, de niet vertaalbare onderdelen zijn gemarkeerd met no translate.
+- De taal van de onderdelen moet meegegeven kunnen worden in die JSON. Elk component moet de nodige taal attributen kunnen accepteren, en gemarkeerd worden. Het doel hierbij is dat de datamodellen uitgebreid moeten worden met:
+  - taal attribuut van de bron
+  - datum en tijd waarden moeten in ISO 8601 format geschreven worden die aansluiten op taal van de pagina
+
+## Design Tokens
+
+Een JSON van de Design Tokens specifiek voor de template, indien van toepassing.

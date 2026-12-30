@@ -90,6 +90,52 @@ const preview: Preview = {
       // snapshots are enabled at the story level
       disableSnapshot: true,
     },
+    options: {
+      // TODO: It's POC, and it's not the main reason of the POC, so I'm not gonna spend much more on it
+      storySort: (a, b) => {
+        // Stories under stories can just be sorted naturally, which is alphabetically
+        // if (a.type === 'story' && b.type === 'story') return 0;
+
+        // Stories under docs can just be sorted naturally, which is alphabetically
+        // if (a.type === 'docs' && b.type === 'story') return 0;
+
+        // Docs before stories
+        // if (a.type !== b.type) {
+        // if (a.type === 'docs') return -1;
+        // if (b.type === 'docs') return 1;
+        // }
+
+        const priority = {
+          Themes: 0,
+          Organisaties: 1,
+          Components: 2,
+          Templates: 3,
+          README: 0,
+          CHANGELOG: 1,
+          Docs: 0,
+        };
+
+        const aParts = a.title.split('/');
+        const bParts = b.title.split('/');
+
+        for (let i = 0; i < Math.max(aParts.length, bParts.length); i++) {
+          const aPart = aParts[i] ?? '';
+          const bPart = bParts[i] ?? '';
+
+          if (aPart === bPart) continue;
+
+          const aPriority = priority[aPart] ?? 2;
+          const bPriority = priority[bPart] ?? 2;
+
+          return aPriority - bPriority || aPart.localeCompare(bPart);
+        }
+
+        return a.name.localeCompare(b.name, undefined, {
+          numeric: true,
+          sensitivity: 'accent',
+        });
+      },
+    },
   },
   decorators: [ThemeDecorator],
 };

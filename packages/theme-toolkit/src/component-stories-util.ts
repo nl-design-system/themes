@@ -1,6 +1,7 @@
 import { ReactNode } from 'react';
 
 export const STORY_GROUPS: { [index: string]: string } = {
+  // Components
   ACCORDION: 'Accordion',
   ACTION_GROUP: 'Action Group',
   ALERT: 'Alerts',
@@ -68,6 +69,8 @@ export const STORY_GROUPS: { [index: string]: string } = {
   TEXT_AREA: 'Text Area',
   TEXT_INPUT: 'Text Input',
   UNORDERED_LIST: 'Unordered List',
+  // Templates
+  NIEUWSBERICHT: 'Nieuwsbericht',
 };
 
 export interface ComponentStory {
